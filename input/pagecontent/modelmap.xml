@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<div xmlns="http://www.w3.org/1999/xhtml" class="model-map-block">
+    <div class="model-map-block">
+        <div class="callout-wrapper">
+            <div class="callout-box">
+                <p>
+                    Le informazioni rappresentate all'interno delle risorse FHIR descritte nella presente guida derivano dagli elementi informativi definiti nell'Allegato 1 del D.M. Salute 19 novembre 2025, pubblicato in GU Serie Generale n. 301 del 30 dicembre 2025 recante "Disciplina del trattamento dei dati personali nell'ambito della infrastruttura della Piattaforma nazionale telemedicina". Tali elementi costituiscono il riferimento principale per l'identificazione, la strutturazione e la rappresentazione delle informazioni cliniche e amministrative associate ai servizi di teleassistenza.
+                    La definizione dei profili FHIR e delle relative modalità di scambio è stata effettuata a partire da tali requisiti informativi.
+                </p>
+            </div>
+        </div>
+        <p style="font-size:1.2em;font-weight:bold;margin-top:1.5rem;">Informazioni Allegato 1 Telemedicina - Profili FHIR</p>
+        <p>
+            Questa pagina illustra la mappatura tra gli elementi informativi definiti nell'Allegato 1 del D.M. Salute 19 novembre 2025 e i profili FHIR utilizzati nella presente Implementation Guide.
+            I profili sono organizzati nelle stesse tre macro-aree degli artefatti: Piano di Teleassistenza, Relazione di Teleassistenza e Risorse Correlate.
+        </p>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <p style="font-size:1.1em;font-weight:bold;margin-top:1.5rem;">Profili - Piano di Teleassistenza</p>
+        <div class="table-wrapper">
+            <table class="table table-striped table-bordered table-hover">
+                <thead>
+                    <tr>
+                        <th>Profilo FHIR</th>
+                        <th>Descrizione</th>
+                        <th>Mapping</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a href="StructureDefinition-BundlePianoTeleassistenza.html"><code>BundlePianoTeleassistenza</code></a>
+                            / <a href="StructureDefinition-CompositionPianoTA.html"><code>CompositionPianoTA</code></a>
+                        </td>
+                        <td>Bundle documento e Composition che strutturano il Piano di Teleassistenza (identificativo, sezioni, firma).</td>
+                        <td><a class="pill" href="map-bundle-composition-piano-ta.html">Bundle/Composition Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-CarePlanPianoDiCuraTeleassistenza.html"><code>CarePlanPianoDiCuraTeleassistenza</code></a></td>
+                        <td>Piano di cura che descrive obiettivi, durata, diagnosi e attività previste per il paziente.</td>
+                        <td><a class="pill" href="map-careplan-piano-ta.html">CarePlan Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-ActivityDefinitionTeleassistenza.html"><code>ActivityDefinitionTeleassistenza</code></a></td>
+                        <td>Definizione delle attività (parametri, soglie, frequenza, orario) previste nel piano.</td>
+                        <td><a class="pill" href="map-activitydefinition-ta.html">ActivityDefinition Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-ServiceRequestTeleassistenza.html"><code>ServiceRequestTeleassistenza</code></a></td>
+                        <td>Richiesta/prescrizione del servizio di teleassistenza (richiedente, esecutore, tipologia).</td>
+                        <td><a class="pill" href="map-servicerequest-ta.html">ServiceRequest Mapping</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <p style="font-size:1.1em;font-weight:bold;margin-top:1.5rem;">Profili - Relazione di Teleassistenza</p>
+        <div class="table-wrapper">
+            <table class="table table-striped table-bordered table-hover">
+                <thead>
+                    <tr>
+                        <th>Profilo FHIR</th>
+                        <th>Descrizione</th>
+                        <th>Mapping</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a href="StructureDefinition-BundleRelazioneTeleassistenza.html"><code>BundleRelazioneTeleassistenza</code></a>
+                            / <a href="StructureDefinition-CompositionRelazioneTeleassistenza.html"><code>CompositionRelazioneTeleassistenza</code></a>
+                        </td>
+                        <td>Bundle documento e Composition che strutturano la Relazione Finale: firma, sezioni cliniche (anamnesi, referto, diagnosi, suggerimenti, terapia).</td>
+                        <td><a class="pill" href="map-bundle-composition-relazione-ta.html">Bundle/Composition Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-CarePlanRelazioneTA.html"><code>CarePlanRelazioneTA</code></a></td>
+                        <td>Piano di cura aggiornato con il riferimento al piano originario, il periodo e le attività erogate.</td>
+                        <td><a class="pill" href="map-careplan-relazione-ta.html">CarePlan Mapping</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <p style="font-size:1.1em;font-weight:bold;margin-top:1.5rem;">Profili - Risorse Correlate</p>
+        <div class="table-wrapper">
+            <table class="table table-striped table-bordered table-hover">
+                <thead>
+                    <tr>
+                        <th>Profilo FHIR</th>
+                        <th>Descrizione</th>
+                        <th>Mapping</th>
+                    </tr>
+                </thead>
+                                <tbody>
+                    <tr>
+                        <td><a href="StructureDefinition-PatientTeleassistenza.html"><code>PatientTeleassistenza</code></a></td>
+                        <td>Paziente destinatario del servizio di teleassistenza.</td>
+                        <td><a class="pill" href="map-patient-ta.html">Patient Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-PractitionerTeleassistenza.html"><code>PractitionerTeleassistenza</code></a> / <a href="StructureDefinition-PractitionerRoleTeleassistenza.html"><code>PractitionerRoleTeleassistenza</code></a></td>
+                        <td>Professionista sanitario erogatore e relativo ruolo/specialita.</td>
+                        <td><a class="pill" href="map-practitioner-ta.html">Practitioner Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-OrganizationT1.html"><code>OrganizationT1</code></a> / <a href="StructureDefinition-OrganizationT2.html"><code>T2</code></a> / <a href="StructureDefinition-OrganizationT3.html"><code>T3</code></a></td>
+                        <td>ASL/ente committente (T1), struttura erogante (T2), unita operativa (T3).</td>
+                        <td><a class="pill" href="map-organization-ta.html">Organization Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-EncounterTeleassistenza.html"><code>EncounterTeleassistenza</code></a></td>
+                        <td>Sessione di teleassistenza erogata al paziente.</td>
+                        <td><a class="pill" href="map-encounter-ta.html">Encounter Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-AppointmentTeleassistenza.html"><code>AppointmentTeleassistenza</code></a></td>
+                        <td>Appuntamento programmato per una sessione di teleassistenza.</td>
+                        <td><a class="pill" href="map-appointment-ta.html">Appointment Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-ObservationTeleassistenza.html"><code>ObservationTeleassistenza</code></a></td>
+                        <td>Parametro vitale o osservazione clinica rilevata durante la teleassistenza.</td>
+                        <td><a class="pill" href="map-observation-ta.html">Observation Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-ProcedureTeleassistenza.html"><code>ProcedureTeleassistenza</code></a></td>
+                        <td>Prestazione clinica eseguita durante le sessioni di teleassistenza.</td>
+                        <td><a class="pill" href="map-procedure-ta.html">Procedure Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-MedicationRequestTeleassistenza.html"><code>MedicationRequestTeleassistenza</code></a></td>
+                        <td>Prescrizione farmacologica nel percorso di teleassistenza.</td>
+                        <td><a class="pill" href="map-medicationrequest-ta.html">MedicationRequest Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-AllergyIntoleranceTeleassistenza.html"><code>AllergyIntoleranceTeleassistenza</code></a></td>
+                        <td>Allergie e intolleranze rilevanti del paziente in teleassistenza.</td>
+                        <td><a class="pill" href="map-allergy-ta.html">AllergyIntolerance Mapping</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="StructureDefinition-Deviceteleassistenza.html"><code>Deviceteleassistenza</code></a></td>
+                        <td>Dispositivo medico per la rilevazione dei parametri in teleassistenza.</td>
+                        <td><a class="pill" href="map-device-ta.html">Device Mapping</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

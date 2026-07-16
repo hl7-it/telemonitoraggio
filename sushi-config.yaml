@@ -25,7 +25,7 @@ publisher:
 # use cases, the value can be an object with keys for id, uri, and version.
 #
 dependencies:
-    hl7.fhir.it.terminology: current
+#    hl7.fhir.it.terminology: current
 #   hl7.fhir.us.core: 3.1.0
 #   hl7.fhir.us.mcode:
 #     id: mcode
@@ -75,14 +75,18 @@ dependencies:
 # │ input/includes. To use a provided input/includes/menu.xml file, delete the "menu"              │
 # │ property below.                                                                                │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+
 menu:
   Home: index.html
-  Artifacts: artifacts.html
-  Specifiche:
-    FlussoDocumentale: specifiche.html
+  Modello Funzionale:
+    Scenario: scenario.html
+    ModelMaps: telemonitoraggio.html  
+  Implementation:
+    Mapping to Profiles: modelmap.html    
   Support:
     FHIR Spec: new-tab http://hl7.org/fhir/R4/index.html
-    Downloads: downloads.html    
+    Downloads: downloads.html  
+  Artifacts: artifacts.html
 
 # ╭───────────────────────────Less Common Implementation Guide Properties──────────────────────────╮
 # │  Uncomment the properties below to configure additional properties on the ImplementationGuide  │
