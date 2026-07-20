@@ -1,5 +1,3 @@
-Alias: $loinc = http://loinc.org
-
 Profile: CompositionPianoTM
 Parent: CompositionTelemedicina
 Id: CompositionPianoTM

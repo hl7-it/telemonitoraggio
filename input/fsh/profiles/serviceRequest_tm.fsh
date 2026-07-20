@@ -1,5 +1,3 @@
-Alias: $brancaPrestazione = https://terminology.agenas.gov.it/ValueSet/brancaPrestazione
-
 Profile: ServiceRequestTelemonitoraggio
 Parent: ServiceRequest
 Id: ServiceRequestTelemonitoraggio

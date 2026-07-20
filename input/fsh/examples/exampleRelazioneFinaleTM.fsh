@@ -1,8 +1,3 @@
-// ===== Alias utili =====
-Alias: $specType = http://terminology.hl7.org/CodeSystem/v2-0487
-Alias: $sct = http://snomed.info/sct
-Alias: $loinc = http://loinc.org
-
 //**********Misurazione peso**********
 Instance: RilevazionePeso
 InstanceOf: ObservationTelemedicina
@@ -306,10 +301,6 @@ Description: "Esempio di Bundle nel contesto della Relazione finale di Telemonit
 // * entry[27].fullUrl = "http://example.org/fhir/Device/device-spo2"
 // * entry[27].resource = DevPulsossimetro
 
-
-// ========== Alias ==========
-Alias: $loinc = http://loinc.org
-Alias: $sct = http://snomed.info/sct
 
 // ========== Risorse DI SUPPORTO (minime) per rispettare le slice ==========
 

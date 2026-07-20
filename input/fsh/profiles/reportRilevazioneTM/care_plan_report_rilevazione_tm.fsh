@@ -1,5 +1,3 @@
-Alias: $Observation = http://hl7.it/fhir/StructureDefinition/Observation
-
 Profile: CarePlanReportRilevazioneTM
 Parent: CarePlan
 Id: CarePlanReportRilevazioneTM

@@ -1,4 +1,3 @@
-Alias: $loinc = http://loinc.org
 // Alias: $CarePlan_Report_Rilevazione_TM = http://hl7.it/fhir/StructureDefinition/CarePlan_ReportRilevazioneTM
 
 Profile: CompositionReportRilevazioneTM

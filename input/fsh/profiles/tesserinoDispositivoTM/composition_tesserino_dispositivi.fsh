@@ -1,7 +1,3 @@
-Alias: $loinc = http://loinc.org
-Alias: $Condition = http://hl7.it/fhir/StructureDefinition/Condition
-Alias: $Procedure = http://hl7.it/fhir/StructureDefinition/Procedure
-
 Profile: CompositionTesserinoDispositiviTM
 Parent: CompositionTelemedicina
 Id: CompositionTesserinoDispositiviTM

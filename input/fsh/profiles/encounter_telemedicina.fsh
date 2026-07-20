@@ -1,5 +1,3 @@
-Alias: $ValueSet-encounter-class.html = http://terminology.hl7.org/ValueSet/encounter-class
-
 Profile: EncounterTelemedicina
 Parent: Encounter
 Id: EncounterTelemedicina

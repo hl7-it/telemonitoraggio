@@ -1,5 +1,3 @@
-Alias: $loinc = http://loinc.org
-
 Profile: CompositionRelazioneFinaleTelemonitoraggio
 Parent: CompositionTelemedicina
 Id: CompositionRelazioneFinaleTelemonitoraggio

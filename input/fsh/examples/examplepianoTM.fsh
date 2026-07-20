@@ -175,11 +175,6 @@ Usage: #example
   * system = "http://hl7.it/sid/codiceFiscale"
   * value = "BNCLRA71E41D612A"
 
-// ===== Alias utili =====
-Alias: $csTipoAlimentazione = http://example.it/fhir/CodeSystem/tipoAlimentazione
-Alias: $csTipoCollegamento = http://example.it/fhir/CodeSystem/tipoCollegamento
-Alias: $sct = http://snomed.info/sct
-
 // ===== Fabbricante (profilo: OrganizationFabbricante) =====
 Instance: OrgFab-AcmeHealth
 InstanceOf: OrganizationFabbricante
@@ -209,17 +204,17 @@ Usage: #example
 * modelNumber = "ACME-B100"
 * type = $sct#39857003 "Weighing patient"
 
-* property[tipoAlimentazione].type.text = "Tipo di alimentazione"
-* property[tipoAlimentazione].type = CSTipoPropertyDeviceDefinitionTM#tipoAlimentazione "Tipo di alimentazione"
-* property[tipoAlimentazione].valueCode.coding[0].system = $csTipoAlimentazione
-* property[tipoAlimentazione].valueCode.coding[0].code = #BAT
-* property[tipoAlimentazione].valueCode.coding[0].display = "Batterie"
+// * property[tipoAlimentazione].type.text = "Tipo di alimentazione"
+// * property[tipoAlimentazione].type = CSTipoPropertyDeviceDefinitionTM#tipoAlimentazione "Tipo di alimentazione"
+// * property[tipoAlimentazione].valueCode.coding[0].system = $csTipoAlimentazione
+// * property[tipoAlimentazione].valueCode.coding[0].code = #BAT
+// * property[tipoAlimentazione].valueCode.coding[0].display = "Batterie"
 
-* property[tipoCollegamento].type.text = "Tipo di collegamento"
-* property[tipoCollegamento].type = CSTipoPropertyDeviceDefinitionTM#tipoCollegamento "Tipo di collegamento"
-* property[tipoCollegamento].valueCode.coding[0].system = $csTipoCollegamento
-* property[tipoCollegamento].valueCode.coding[0].code = #BLE
-* property[tipoCollegamento].valueCode.coding[0].display = "Bluetooth Low Energy"
+// * property[tipoCollegamento].type.text = "Tipo di collegamento"
+// * property[tipoCollegamento].type = CSTipoPropertyDeviceDefinitionTM#tipoCollegamento "Tipo di collegamento"
+// * property[tipoCollegamento].valueCode.coding[0].system = $csTipoCollegamento
+// * property[tipoCollegamento].valueCode.coding[0].code = #BLE
+// * property[tipoCollegamento].valueCode.coding[0].display = "Bluetooth Low Energy"
 
 // --- Sfigmomanometro BT ACME-P200 ---
 Instance: DevDef-Sfigmo-P200
@@ -230,15 +225,15 @@ Usage: #example
 * modelNumber = "ACME-P200"
 * type = $sct#75367002 "Blood pressure"
 
-* property[tipoAlimentazione].type.text = "Tipo di alimentazione"
-* property[tipoAlimentazione].valueCode.coding[0].system = $csTipoAlimentazione
-* property[tipoAlimentazione].valueCode.coding[0].code = #BAT
-* property[tipoAlimentazione].valueCode.coding[0].display = "Batterie"
+// * property[tipoAlimentazione].type.text = "Tipo di alimentazione"
+// * property[tipoAlimentazione].valueCode.coding[0].system = $csTipoAlimentazione
+// * property[tipoAlimentazione].valueCode.coding[0].code = #BAT
+// * property[tipoAlimentazione].valueCode.coding[0].display = "Batterie"
 
-* property[tipoCollegamento].type.text = "Tipo di collegamento"
-* property[tipoCollegamento].valueCode.coding[0].system = $csTipoCollegamento
-* property[tipoCollegamento].valueCode.coding[0].code = #BT
-* property[tipoCollegamento].valueCode.coding[0].display = "Bluetooth"
+// * property[tipoCollegamento].type.text = "Tipo di collegamento"
+// * property[tipoCollegamento].valueCode.coding[0].system = $csTipoCollegamento
+// * property[tipoCollegamento].valueCode.coding[0].code = #BT
+// * property[tipoCollegamento].valueCode.coding[0].display = "Bluetooth"
 
 // --- Pulsossimetro BT ACME-O50 ---
 Instance: DevDef-Pulsossimetro-O50
@@ -249,15 +244,15 @@ Usage: #example
 * modelNumber = "ACME-O50"
 * type = $sct#448703006 "Pulse oximeter"
 
-* property[tipoAlimentazione].type.text = "Tipo di alimentazione"
-* property[tipoAlimentazione].valueCode.coding[0].system = $csTipoAlimentazione
-* property[tipoAlimentazione].valueCode.coding[0].code = #BAT
-* property[tipoAlimentazione].valueCode.coding[0].display = "Batterie"
+// * property[tipoAlimentazione].type.text = "Tipo di alimentazione"
+// * property[tipoAlimentazione].valueCode.coding[0].system = $csTipoAlimentazione
+// * property[tipoAlimentazione].valueCode.coding[0].code = #BAT
+// * property[tipoAlimentazione].valueCode.coding[0].display = "Batterie"
 
-* property[tipoCollegamento].type.text = "Tipo di collegamento"
-* property[tipoCollegamento].valueCode.coding[0].system = $csTipoCollegamento
-* property[tipoCollegamento].valueCode.coding[0].code = #BT
-* property[tipoCollegamento].valueCode.coding[0].display = "Bluetooth"
+// * property[tipoCollegamento].type.text = "Tipo di collegamento"
+// * property[tipoCollegamento].valueCode.coding[0].system = $csTipoCollegamento
+// * property[tipoCollegamento].valueCode.coding[0].code = #BT
+// * property[tipoCollegamento].valueCode.coding[0].display = "Bluetooth"
 
 
 // ===== Dispositivi conformi a DeviceTelemonitoraggio =====
@@ -340,12 +335,6 @@ Usage: #example
 * type = $sct#448703006 "Pulse oximeter"
 
 
-// ===== Alias utili =====
-Alias: $loinc = http://loinc.org
-Alias: $sct = http://snomed.info/sct
-Alias: $catTM = http://example.it/fhir/CodeSystem/observation-category-telemonitoraggio
-Alias: $icd9cm = http://hl7.org/fhir/sid/icd-9-cm
-
 // ======================================================
 // OBSERVATION DEFINITION — profilo: ObservationDefinitionPianoTM
 // ======================================================
@@ -356,7 +345,7 @@ InstanceOf: ObservationDefinitionPianoTM
 Description: "Esempio di ObservationDefinitionPianoTM per il peso corporeo"
 Usage: #example
 * id = "obsdef-peso"
-* category[0].coding[0].system = $catTM
+// * category[0].coding[0].system = $catTM
 * category[0].coding[0].code = #intermediato
 * category[0].coding[0].display = "Intermediato"
 * code = $loinc#29463-7 "Body weight"
@@ -369,7 +358,7 @@ InstanceOf: ObservationDefinitionPianoTM
 Description: "Esempio di ObservationDefinitionPianoTM per la pressione arteriosa sistolica"
 Usage: #example
 * id = "obsdef-pas"
-* category[0].coding[0].system = $catTM
+// * category[0].coding[0].system = $catTM
 * category[0].coding[0].code = #intermediato
 * category[0].coding[0].display = "Intermediato"
 * code = $loinc#8480-6 "Systolic blood pressure"
@@ -386,7 +375,7 @@ InstanceOf: ObservationDefinitionPianoTM
 Description: "Esempio di ObservationDefinitionPianoTM per la pressione arteriosa diastolica"
 Usage: #example
 * id = "obsdef-pad"
-* category[0].coding[0].system = $catTM
+// * category[0].coding[0].system = $catTM
 * category[0].coding[0].code = #intermediato
 * category[0].coding[0].display = "Intermediato"
 * code = $loinc#8462-4 "Diastolic blood pressure"
@@ -403,7 +392,7 @@ InstanceOf: ObservationDefinitionPianoTM
 Description: "Esempio di ObservationDefinitionPianoTM per la frequenza cardiaca"
 Usage: #example
 * id = "obsdef-fc"
-* category[0].coding[0].system = $catTM
+// * category[0].coding[0].system = $catTM
 * category[0].coding[0].code = #intermediato
 * category[0].coding[0].display = "Intermediato"
 * code = $loinc#8867-4 "Heart rate"
@@ -420,7 +409,7 @@ InstanceOf: ObservationDefinitionPianoTM
 Description: "Esempio di ObservationDefinitionPianoTM per la SpO2"
 Usage: #example
 * id = "obsdef-spo2"
-* category[0].coding[0].system = $catTM
+// * category[0].coding[0].system = $catTM
 * category[0].coding[0].code = #intermediato
 * category[0].coding[0].display = "Intermediato"
 * code = $loinc#59408-5 "Oxygen saturation in Arterial blood by Pulse oximetry"
