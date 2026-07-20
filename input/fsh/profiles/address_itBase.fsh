@@ -45,6 +45,14 @@ Description: "Descrizione di Address con parti addizionali specifiche per gli in
 * city ^short = "Nome del comune"
 * city ^definition = "Nome della città, paese, frazione, ecc."
 * city ^alias[0] = "Comune"
+* city 1..1
+* city.extension contains
+    $iso21090-code-string named codiceComune 0..1
+* city.extension[codiceComune].valueCoding from VsIstatComune (preferred)
+* city.extension[codiceComune].valueCoding.system 1..1
+* city.extension[codiceComune].valueCoding.code 1..1
+* city.extension[codiceComune] ^sliceName = "codiceComune"
+* city.extension[codiceComune] ^short = "Codice Comune"
 * district ^short = "Nome della Provincia"
 * district ^definition = "Nome dell'area amministrativa (county).\r\nPer gli indirizzi italiani è usato per indicare la Provincia"
 * district ^alias[0] = "Provincia"
