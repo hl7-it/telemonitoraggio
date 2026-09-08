@@ -513,7 +513,7 @@ Title: "CompositionPianoTelemonitoraggio"
 Description: "Esempio di Composition nel contesto del Piano di Telemonitoraggio"
 Usage: #example
 * status = #final
-* type = $loinc#53576-5 "Personal health monitoring report Document"
+* type = $loinc#53576-5 "Personal Health Monitoring Report"
 * date = "2025-11-07T10:00:00+01:00"
 * subject = Reference(PatientTelemonitoraggioExample)
 * author = Reference(RoleMedicoBianchiTM)

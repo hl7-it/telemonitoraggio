@@ -1,7 +1,7 @@
 Profile: BundlePianoTM
 Parent: Bundle
 Id: BundlePianoTM
-Description: "Profilo del Bundle utilizzato nel contesto del Piano di Telemonitoraggio"
+Description: "Profilo del Bundle utilizzato per rappresentare il documento di Piano di Telemonitoraggio. Contiene la Composition principale e tutte le risorse cliniche, organizzative e di supporto necessarie alla piena comprensione del piano previsto."
 * ^status = #draft
 * type = #document (exactly)
 * entry ^slicing.discriminator[0].type = #type

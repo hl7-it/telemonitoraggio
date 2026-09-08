@@ -1,7 +1,7 @@
 Profile: ObservationDefinitionPianoTM
 Parent: ObservationDefinition
 Id: ObservationDefinitionPianoTM
-Description: "Profilo della Observation utilizzata nel contesto del Telemonitoraggio"
+Description: "Profilo della ObservationDefinition utilizzato per definire i parametri clinici da rilevare durante il telemonitoraggio, comprese soglie e regole di allarme."
 * ^status = #draft
 * category ^short = "Tipologia di rilevazione (e.g. intermediato, ciclo chiuso (interoperabilità diretta))"
 * code ^short = "Codice del parametro rilevato durante l'attività di telemonitoraggio"

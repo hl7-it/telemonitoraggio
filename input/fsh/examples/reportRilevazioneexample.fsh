@@ -49,7 +49,7 @@ Title: "CompositionReportRilevazione"
 * subject = Reference(PatientTelemonitoraggioExample)
 * author = Reference(RoleMedicoBianchiTM)
 * attester[legalAuthenticator].mode = #legal
-* attester[legalAuthenticator].time = "2025-11-07T10:15:00+01:00"
+* attester[legalAuthenticator].time = "2025-11-09T09:00:00+01:00"
 * attester[legalAuthenticator].party = Reference(RoleMedicoBianchiTM)
 
 * section[pianoDiCura].code = http://loinc.org#18776-5

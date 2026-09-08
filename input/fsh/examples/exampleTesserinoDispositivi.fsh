@@ -40,7 +40,7 @@ Usage: #example
 Description: "Esempio di Bundle nel contesto del Tesserino Dispositivo di Telemonitoraggio."
 * type = #document
 * identifier.system = "urn:ietf:rfc:39861"
-* identifier.value = "urn:uuid:bnd-tm-2025-11-11-124"
+* identifier.value = "urn:uuid:bnd-tm-2025-11-07-124"
 * timestamp = "2025-11-07T10:30:00+01:00"
 
 * entry[0].fullUrl = "http://example.org/fhir/Composition/composition-tesserinodisp"

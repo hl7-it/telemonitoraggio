@@ -2,7 +2,7 @@
 Profile: OrganizationFabbricante
 Parent: Organization
 Id: OrganizationFabbricante
-Description: "Profilo della risorsa Organization che rappresenta il fabbricante del dispositivo."
+Description: "Profilo della risorsa Organization utilizzato per rappresentare il produttore o il fornitore del dispositivo impiegato nel telemonitoraggio. Include i riferimenti identificativi e i dati di contatto utili per la gestione del dispositivo."
 * ^status = #draft
 * identifier ^short = "Identificativi di Organization"
 

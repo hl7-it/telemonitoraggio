@@ -1,7 +1,7 @@
 Profile: PractitionerTelemonitoraggio
 Parent: Practitioner
 Id: PractitionerTelemonitoraggio
-Description: "Profilo base del Practitioner condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo del Practitioner utilizzato per rappresentare il personale sanitario coinvolto nei processi di telemedicina e telemonitoraggio."
 * ^version = "0.1.0"
 * ^status = #active
 

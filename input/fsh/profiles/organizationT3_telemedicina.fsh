@@ -1,7 +1,7 @@
 Profile: OrganizationT3
 Parent: Organization
 Id: OrganizationT3
-Description: "Profilo base generico per Organization di tipo 3 (es. Reparto, ambulatorio)"
+Description: "Profilo generico per le strutture organizzative di livello operativo, come reparti o ambulatori, che partecipano alla gestione dell'assistenza a distanza."
 
 * identifier ^short = "Identificativo dell'organizzazione."
 * identifier ^definition = "Identificativi di Organization usati per identificare l'Organization su diversi sistemi"

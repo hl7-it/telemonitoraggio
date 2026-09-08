@@ -1,7 +1,7 @@
 Profile: CompositionTelemedicina
 Parent: Composition
 Id: CompositionTelemedicina
-Description: "Profilo base della Composition condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo base della Composition utilizzato per rappresentare i documenti clinici prodotti nell'ambito della telemedicina. Struttura il contenuto informativo in sezioni coerenti con il contesto di assistenza e refertazione."
 * ^version = "1.0.0"
 * ^status = #draft
 * ^experimental = true

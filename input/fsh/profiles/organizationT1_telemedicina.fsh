@@ -1,7 +1,7 @@
 Profile: OrganizationT1
 Parent: Organization
 Id: OrganizationT1
-Description: "Profilo base generico per Organization di tipo 1 (es. ASL, AO, IRCCS)"
+Description: "Profilo generico per le organizzazioni di livello territoriale o aziendale coinvolte nel contesto della telemedicina, quali ASL, aziende ospedaliere o IRCCS."
 
 * identifier ^short = "Identificativo dell'organizzazione."
 * identifier ^definition = "Identificativi di Organization usati per identificare l'Organization su diversi sistemi"

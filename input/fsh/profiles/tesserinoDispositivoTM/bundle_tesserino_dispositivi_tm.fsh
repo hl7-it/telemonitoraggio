@@ -1,7 +1,7 @@
 Profile: BundleTesserinoDispositiviTM
 Parent: Bundle
 Id: BundleTesserinoDispositiviTM
-Description: "Profilo del Bundle utilizzato nel contesto del Tesserino Dispositivi"
+Description: "Profilo del Bundle utilizzato per rappresentare il Tesserino Dispositivi Telemonitoraggio, includendo la Composition e i riferimenti ai dispositivi assegnati."
 * ^status = #draft
 * type = #document (exactly)
 * entry ^slicing.discriminator[0].type = #type

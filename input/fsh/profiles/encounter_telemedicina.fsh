@@ -1,7 +1,7 @@
 Profile: EncounterTelemedicina
 Parent: Encounter
 Id: EncounterTelemedicina
-Description: "Profilo base dell'Encounter condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo dell'Encounter utilizzato per rappresentare l'evento clinico o assistenziale legato alla telemedicina. Distingue il contesto temporale, l'episodio di cura e gli elementi di pianificazione associati."
 * ^status = #draft
 
 * extension contains

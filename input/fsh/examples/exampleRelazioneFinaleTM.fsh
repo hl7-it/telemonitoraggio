@@ -113,13 +113,13 @@ Usage: #example
 * id = "careplan-relfin-tm"
 
 * identifier[0].system = "http://example.it/fhir/CarePlan/identifier"
-* identifier[0].value = "TM-2025-07-12-123"
+* identifier[0].value = "TM-2025-12-07-123"
 * subject = Reference(PatientTelemonitoraggioExample)
 
 * status = #completed
 * intent = #order
 
-* created = "2025-07-12T16:15:00+01:00"
+* created = "2025-12-07T16:15:00+01:00"
 
 * activity[+].outcomeReference = Reference(RilevazionePeso)
 * activity[+].outcomeReference = Reference(RilevazionePressione)
@@ -462,7 +462,7 @@ Description: "Esempio di allegati"
 Usage: #example
 * id = "allegato-pdf"
 * status = #current
-* type = $loinc#53576-5 "Personal health monitoring report Document"
+* type = $loinc#53576-5 "Personal Health Monitoring Report"
 * subject = Reference(PatientTelemonitoraggioExample)
 * date = "2025-12-07T16:25:00+01:00"
 * content[0].attachment.url = "http://example.org/files/opuscolo-scompenso.pdf"

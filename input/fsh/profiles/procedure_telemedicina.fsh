@@ -1,7 +1,7 @@
 Profile: ProcedureTelemonitoraggio
 Parent: Procedure
 Id: ProcedureTelemonitoraggio
-Description:  "Profilo base della Procedure condiviso in tutti i documenti di Telemedicina"
+Description:  "Profilo della Procedure utilizzato per rappresentare le procedure cliniche o assistenziali eseguite nel contesto della telemedicina."
 
 * ^status = #draft
 * extension contains http://hl7.org/fhir/StructureDefinition/procedure-method named modalitaEsecuzioneProcedura 0..1

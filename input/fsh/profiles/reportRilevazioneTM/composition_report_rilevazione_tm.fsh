@@ -3,7 +3,7 @@
 Profile: CompositionReportRilevazioneTM
 Parent: CompositionTelemedicina
 Id: CompositionReportRilevazioneTM
-Description: "Profilo della Composition utilizzata nel contesto del Report Rilevazione di Telemonitoraggio"
+Description: "Profilo della Composition utilizzato per strutturare il Report Rilevazione Telemonitoraggio, aggregando i dati raccolti e le sezioni informative rilevanti."
 * ^status = #draft
 * type = $loinc#64296-7 (exactly)
 

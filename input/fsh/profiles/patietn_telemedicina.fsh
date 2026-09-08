@@ -1,7 +1,7 @@
 Profile: PatientTelemonitoraggio
 Parent: Patient
 Id: PatientTelemonitoraggio
-Description: "Profilo base del Patient condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo del Patient utilizzato per rappresentare l'assistito coinvolto nei percorsi di telemedicina e telemonitoraggio. Include gli identificativi principali e i dati anagrafici necessari alla correlazione delle informazioni cliniche."
 * ^version = "1.0.0"
 * ^status = #draft
 * ^experimental = true
@@ -93,6 +93,7 @@ Description: "Profilo base del Patient condiviso in tutti i documenti di Telemed
 * generalPractitioner[aziendaAssistenza] ^short = "Codice e descrizione dell'Azienda sanitaria di residenza dell'assistito"
 
 * managingOrganization ^short = "Codice e descrizione Azienda sanitaria da cui il paziente è assistito"
+* managingOrganization only Reference(OrganizationT1)
 
 Invariant: pat-id-cf-1
 Description: "Il Codice Fiscale deve essere di 16 caratteri alfanumerici (3 per il cognome; 3 per il nome; 2 caratteri numerici per l'anno di nascita; 1 per il mese di nascita; 2 caratteri numerici per il giorno di nascita ed il sesso; 4 associati al Comune oppure allo Stato estero di nascita. 1 carattere di controllo"

@@ -1,7 +1,7 @@
 Profile: CarePlanPianoDiCuraTelemonitoraggio
 Parent: CarePlan
 Id: CarePlanPianoDiCuraTelemonitoraggio
-Description: "Profilo del CarePlan utilizzato nel contesto del Telemonitoraggio"
+Description: "Profilo del CarePlan utilizzato per descrivere il piano di cura previsto nel contesto del telemonitoraggio, includendo le attività programmati e i parametri clinici da monitorare."
 * ^status = #draft
 * extension contains CarePlanStato named statoDelPiano 0..1
 * identifier 1..

@@ -1,7 +1,7 @@
 Profile: SpecimenRelazioneFinaleTm
 Parent: Specimen
 Id: SpecimenRelazioneFinaleTm
-Description: "Profilo dello Specimen ne contesto del Report Rilevazione di Telemonitoraggio"
+Description: "Profilo dello Specimen utilizzato per rappresentare i campioni biologici o materiali clinici associati alla Relazione Finale di Telemonitoraggio."
 * ^version = "1.0.0"
 * ^status = #draft
 * ^experimental = true

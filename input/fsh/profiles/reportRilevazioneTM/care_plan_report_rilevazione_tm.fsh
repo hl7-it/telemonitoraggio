@@ -1,7 +1,7 @@
 Profile: CarePlanReportRilevazioneTM
 Parent: CarePlan
 Id: CarePlanReportRilevazioneTM
-Description: "Profilo del Care Plan utilizzato nel contesto del Report Rilevazione di Telemonitoraggio"
+Description: "Profilo del CarePlan utilizzato per documentare il percorso di gestione associato al Report Rilevazione Telemonitoraggio."
 * ^status = #draft
 * identifier 1..
 * identifier ^short = "Codice identificativo del Piano"

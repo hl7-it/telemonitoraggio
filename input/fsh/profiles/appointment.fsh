@@ -3,7 +3,7 @@
 Profile: AppointmentTelemedicina
 Parent: Appointment
 Id: AppointmentTelemedicina
-Description: "Profilo base del Appointment condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo base dell'Appointment utilizzato per rappresentare un appuntamento clinico o di assistenza nel contesto della telemedicina. Supporta la pianificazione di visite, controlli e attivazioni di prestazioni erogate a distanza."
 * ^status = #draft
 * ^date = "2023-10-18T12:01:35+02:00"
 

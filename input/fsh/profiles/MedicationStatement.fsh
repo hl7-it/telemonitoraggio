@@ -3,7 +3,7 @@ Profile: MedicationStatementTelemedicina
 Parent: MedicationStatement
 Id: MedicationStatementTelemedicina
 Title: "MedicationStatement Telemedicina"
-Description: "Profilo base della MedicationStatement condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo della MedicationStatement utilizzato per rappresentare la terapia in atto o la terapia documentata nel contesto della telemedicina. Supporta la registrazione delle prescrizioni e delle informazioni farmaceutiche rilevanti."
 * ^status = #draft
 
 // Limit medication to CodeableConcept

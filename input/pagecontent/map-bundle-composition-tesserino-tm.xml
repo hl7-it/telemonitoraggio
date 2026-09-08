@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<div xmlns="http://www.w3.org/1999/xhtml">
+  <body>
+    <div class="model-map-block">
+      <div class="callout-wrapper">
+        <div class="callout-box">
+          Le informazioni rappresentate nella presente tabella derivano dagli elementi informativi definiti nell'Allegato 1 del D.M. Salute 19 novembre 2025, pubblicato in GU Serie Generale n. 301 del 30 dicembre 2025 recante "Disciplina del trattamento dei dati personali nell'ambito della infrastruttura della Piattaforma nazionale telemedicina" e sono mappate sui profili FHIR del Bundle/Composition del Tesserino Dispositivi di Telemonitoraggio.
+        </div>
+      </div>
+    </div>
+    <p style="font-size:1.2em;font-weight:bold;margin-top:1.5rem;">Allegato 1 Telemedicina &#8594; Tesserino Dispositivi di Telemonitoraggio (Bundle/Composition)</p>
+    <p>
+      Questa pagina illustra come gli elementi informativi del Tesserino Dispositivi di Telemonitoraggio, previsti dall'Allegato 1 del D.M. Salute 19 novembre 2025, siano rappresentati nei profili FHIR del Bundle e della Composition della presente IG.
+    </p>
+    <div class="table-wrap" style="width:100%;overflow-x:auto;">
+      <table class="table table-striped table-bordered table-hover" style="width:100%;table-layout:fixed;word-wrap:break-word;word-break:break-word;font-size:0.85em;" summary="Allegato 1 - Tesserino Dispositivi di Telemonitoraggio (Bundle/Composition)">
+        <colgroup>
+          <col style="width:18%;" />
+          <col style="width:27%;" />
+          <col style="width:12%;" />
+          <col style="width:43%;" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Contenuto informativo</th>
+            <th>Descrizione</th>
+            <th>Risorsa FHIR</th>
+            <th>Path associato</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Denominazione del dispositivo</td><td>Denominazione del dispositivo</td><td>CompositionTesserinoDispositiviTM/DeviceUseStatementTelemonitoraggio/DeviceTelemonitoraggio</td><td>Composition.section[informazioniDevice].entry.resolve().ofType(DeviceUseStatement).device.resolve().ofType(Device).deviceName[nomeDelDevice]</td></tr>
+          <tr><td>Modello del dispositivo</td><td>Modello del dispositivo</td><td>CompositionTesserinoDispositiviTM/DeviceUseStatementTelemonitoraggio/DeviceTelemonitoraggio</td><td>Composition.section[informazioniDevice].entry.resolve().ofType(DeviceUseStatement).device.resolve().ofType(Device).deviceName[modelloDelDevice]</td></tr>
+          <tr><td>Tipologia del dispositivo</td><td>Tipologia del dispositivo</td><td>CompositionTesserinoDispositiviTM/DeviceUseStatementTelemonitoraggio/DeviceTelemonitoraggio</td><td>Composition.section[informazioniDevice].entry.resolve().ofType(DeviceUseStatement).device.resolve().ofType(Device).type</td></tr>
+          <tr><td>Identificazione unica del dispositivo (UDI)</td><td>L'UDI utilizza il formato "identificazione automatica e raccolta dei dati" (AIDC), ad esempio codici a barre lineari o 2D e l'identificativo del dispositivo UDI (UDI-DI) utilizza un formato leggibile dall'uomo</td><td>CompositionTesserinoDispositiviTM/DeviceUseStatementTelemonitoraggio/DeviceTelemonitoraggio</td><td>Composition.section[informazioniDevice].entry.resolve().ofType(DeviceUseStatement).device.resolve().ofType(Device).udiCarrier</td></tr>
+          <tr><td>Numero di serie, oppure, se del caso, numero di lotto</td><td>Numero seriale, quando applicabile, oppure numero del lotto</td><td>CompositionTesserinoDispositiviTM/DeviceUseStatementTelemonitoraggio/DeviceTelemonitoraggio</td><td>Composition.section[informazioniDevice].entry.resolve().ofType(DeviceUseStatement).device.resolve().ofType(Device).serialNumber or lotNumber</td></tr>
+          <tr><td>Nome e indirizzo del fabbricante del dispositivo medico</td><td>Nome e indirizzo del fabbricante del dispositivo medico in oggetto</td><td>CompositionTesserinoDispositiviTM/DeviceUseStatementTelemonitoraggio/DeviceTelemonitoraggio/OrganizationFabbricante</td><td>Composition.section[informazioniDevice].entry.resolve().ofType(DeviceUseStatement).device.resolve().ofType(Device).manufacturer.extension[datifabbricante].resolve().ofType(Organization).address+name</td></tr>
+          <tr><td>Sito web del fabbricante del dispositivo medico</td><td>Sito web del fabbricante del dispositivo medico in oggetto</td><td>CompositionTesserinoDispositiviTM/DeviceUseStatementTelemonitoraggio/DeviceTelemonitoraggio/OrganizationFabbricante</td><td>Composition.section[informazioniDevice].entry.resolve().ofType(DeviceUseStatement).device.resolve().ofType(Device).manufacturer.extension[datifabbricante].resolve().ofType(Organization).telecom.where(system='url')</td></tr>
+          <tr><td>Nome e indirizzo dell'istituzione sanitaria che ha effettuato l'assegnazione</td><td>Nome e indirizzo dell'istituzione sanitaria che ha effettuato l'assegnazione del dispositivo in oggetto</td><td>CompositionTesserinoDispositiviTM/DeviceUseStatementTelemonitoraggio/DeviceTelemonitoraggio/Organization</td><td>Composition.section[informazioniDevice].entry.resolve().ofType(DeviceUseStatement).device.resolve().ofType(Device).owner.resolve().ofType(Organization).address+name</td></tr>
+          <tr><td>Branca</td><td>Branca specialistica ambulatoriale</td><td>CompositionTesserinoDispositiviTM/PractitionerRoleTelemonitoraggio</td><td>Composition.author.resolve().ofType(PractitionerRole).specialty</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:2rem;color:#555;">
+      Torna alla panoramica: <a href="modelmap.html">Allegato 1 Telemedicina &#8594; Profili FHIR</a>
+    </p>
+  </body>
+</div>

@@ -1,7 +1,7 @@
 Profile: MedicationRequestTelemedicina
 Parent: MedicationRequest
 Id: MedicationRequestTelemedicina
-Description: "Profilo base della MedicationRequest condiviso in tutti i documenti di Telemedicina" 
+Description: "Profilo della MedicationRequest utilizzato per rappresentare richieste di terapia o prescrizioni nel contesto della telemedicina. Include informazioni relative alla prescrizione, alla somministrazione e al paziente interessato." 
 * ^status = #draft
 * identifier ^short = "Identificativo business della risorsa"
 * identifier ^definition = "Identificativo business della risorsa"

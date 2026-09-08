@@ -1,7 +1,7 @@
 Profile: BundleRelazioneFinaleTM
 Parent: Bundle
 Id: BundleRelazioneFinaleTM
-Description: "Profilo del Bundle utilizzato nel contesto della Relazione Finale di Telemonitoraggio"
+Description: "Profilo del Bundle utilizzato per rappresentare la Relazione Finale di Telemonitoraggio. Contiene la Composition e tutte le risorse cliniche, amministrative e organizzative necessarie alla completa rappresentazione della prestazione erogata."
 * ^status = #draft
 * type = #document (exactly)
 * entry ^slicing.discriminator[0].type = #type

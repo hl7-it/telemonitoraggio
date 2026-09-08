@@ -1,7 +1,7 @@
 Profile: DiagnosticReportTelemonitoraggio
 Parent: DiagnosticReport
 Id: DiagnosticReportTelemonitoraggio
-Description: "Profilo base della DiagnosticReport condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo della DiagnosticReport utilizzato per rappresentare il referto clinico associato a una prestazione di telemedicina. Consente di descrivere il risultato diagnostico, il contesto di erogazione e le osservazioni correlate."
 * ^version = "1.0.0"
 * ^status = #draft
 // TODO: rivedere extension

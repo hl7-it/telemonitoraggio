@@ -61,12 +61,82 @@ Il bundle di tipo document consente di rappresentare la documentazione di telemo
 
 L'adozione di entrambe le rappresentazioni permette quindi di supportare sia gli scenari orientati al documento sia gli scenari orientati ai dati, favorendo la continuità assistenziale, l'integrazione tra sistemi e il riutilizzo delle informazioni cliniche nel contesto dei servizi di telemonitoraggio.
 
-### Dipendenze
-{% include dependency-table.xhtml %}
+<img src="design_telemonitoraggio.png" width="800"/>
 
-### Details
-#### Cross-Version Analysis
-{% include cross-version-analysis.xhtml %}
+<br clear="all"/>
+
+### Autori e contributori
+<table>
+<thead>
+<tr class="header">
+<th>Ruolo</th>
+<th>Nome</th>
+<th>Organizzazione</th>
+<th>Contatto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Autore</td>
+<td>Leonardo Alcaro</td>
+<td>HL7 Italia</td>
+<td>leonardo.alcaro@regione.calabria.it</td>
+</tr>
+<tr class="even">
+<td>Autore</td>
+<td>Mario Sicuranza</td>
+<td>HL7 Italia</td>
+<td>mario.sicuranza@icar.cnr.it</td>
+</tr>
+<tr class="even">
+<td>Autore</td>
+<td>Sara Marceglia</td>
+<td>Agenas</td>
+<td>marceglia@agenas.it</td>
+</tr>
+<tr class="odd">
+<td>Autore</td>
+<td>Federica Dessì</td>
+<td>Deloitte S.B. S.r.l.
+ </td>
+<td>fdessi@deloitte.it</td>
+</tr>
+<tr class="odd">
+<td>Autore</td>
+<td>Sonia Biasi</td>
+<td>Deloitte S.B. S.r.l.
+ </td>
+<td>sbiasi@deloitte.it</td>
+</tr>
+<tr class="odd">
+<td>Autore</td>
+<td>Davide Spanu</td>
+<td>Deloitte S.B. S.r.l.
+ </td>
+<td>dspanu@deloitte.it</td>
+</tr>
+<tr class="odd">
+<td>Autore</td>
+<td>William Tasinazzo</td>
+<td>Deloitte S.B. S.r.l.
+ </td>
+<td>wtasinazzo@deloitte.it</td>
+</tr>
+<tr class="even">
+<td>Autore</td>
+<td>Maria Giovanna Antida Preziosi</td>
+<td>SOGEI</td>
+<td>mpreziosi@sogei.it</td>
+</tr>
+</tbody>
+</table>
 
 ### Intellectual Property Statements
 {% include ip-statements.xhtml %}
+
+### Dipendenze table
+{% include dependency-table.xhtml %}
+
+#### Cross-Version Analysis
+{% include cross-version-analysis.xhtml %}
+

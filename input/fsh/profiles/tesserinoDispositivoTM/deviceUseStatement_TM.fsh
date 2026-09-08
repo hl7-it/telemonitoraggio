@@ -1,7 +1,7 @@
 Profile: DeviceUseStatementTelemonitoraggio
 Parent: DeviceUseStatement
 Id: DeviceUseStatementTelemonitoraggio
-Description: "Profilo della DeviceUseStatement che identifica il legame tra l'assistito e il device"
+Description: "Profilo della DeviceUseStatement utilizzato per rappresentare il legame tra l'assistito e il dispositivo assegnato nell'ambito del telemonitoraggio."
 * ^status = #draft
 * status = #active
 * subject only Reference(PatientTelemonitoraggio)

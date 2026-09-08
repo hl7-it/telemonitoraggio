@@ -53,6 +53,39 @@ dependencies:
 #     simpleExamples.xml:
 #     complexExamples.xml:
 #
+pages:
+  index.md:
+    title: Home
+  scenario.md:
+    title: Scenario
+  telemonitoraggio.md:
+    title: Modello Funzionale
+  modelmap.xml:
+    title: Mapping verso i Profili
+    map-bundle-composition-piano-tm.xml:
+      title: Mapping Piano (Bundle/Composition)
+    map-careplan-piano-tm.xml:
+      title: Mapping Piano (CarePlan)
+    map-activitydefinition-piano-tm.xml:
+      title: Mapping Piano (ActivityDefinition)
+    map-observationdefinition-piano-tm.xml:
+      title: Mapping Piano (ObservationDefinition)
+    map-careplan-report-tm.xml:
+      title: Mapping Report Rilevazione (CarePlan)
+    map-bundle-composition-tesserino-tm.xml:
+      title: Mapping Tesserino Dispositivi (Bundle/Composition)
+    map-deviceusestatement-tesserino-tm.xml:
+      title: Mapping Tesserino Dispositivi (DeviceUseStatement)
+    map-bundle-composition-relazione-tm.xml:
+      title: Mapping Relazione Finale (Bundle/Composition)
+    map-careplan-relazione-tm.xml:
+      title: Mapping Relazione Finale (CarePlan)
+    map-encounter-relazione-tm.xml:
+      title: Mapping Relazione Finale (Encounter)
+    map-observation-relazione-tm.xml:
+      title: Mapping Relazione Finale (Observation)
+  downloads.md:
+    title: Downloads
 #
 # The parameters property represents IG.definition.parameter. Rather
 # than a list of code/value pairs (as in the ImplementationGuide
@@ -80,9 +113,9 @@ menu:
   Home: index.html
   Modello Funzionale:
     Scenario: scenario.html
-    ModelMaps: telemonitoraggio.html  
+    ModelMaps: telemonitoraggio.html 
   Implementation:
-    Mapping to Profiles: modelmap.html    
+    Mapping to Profiles: modelmap.html     
   Support:
     FHIR Spec: new-tab http://hl7.org/fhir/R4/index.html
     Downloads: downloads.html  
@@ -159,7 +192,7 @@ groups:
   GroupA:
     name: Profili Piano di Telemonitoraggio
     description: Profili utilizzati nel contesto del Piano di Telemonitoraggio
-    resources:
+    resources: 
     - StructureDefinition/BundlePianoTM
     - StructureDefinition/CompositionPianoTM
     - StructureDefinition/CarePlanPianoDiCuraTelemonitoraggio
@@ -190,6 +223,167 @@ groups:
     - StructureDefinition/BundleTesserinoDispositiviTM
     - StructureDefinition/CompositionTesserinoDispositiviTM
     - StructureDefinition/DeviceUseStatementTelemonitoraggio
+  GroupE:
+    name: Profili Correlati
+    description: Profili di supporto correlati al telemonitoraggio, utilizzati trasversalmente dai vari contesti (Piano, Relazione Finale, Report, Tesserino).
+    resources:
+    - StructureDefinition/AddressItTelemedicina
+    - StructureDefinition/AllergyIntoleranceTelemedicina
+    - StructureDefinition/AppointmentTelemedicina
+    - StructureDefinition/CarePlanPianoDiCuraTM
+    - StructureDefinition/CompositionTelemedicina
+    - StructureDefinition/ConditionTelemonitoraggio
+    - StructureDefinition/DeviceDefinitionTelemonitoraggio
+    - StructureDefinition/DeviceTelemonitoraggio
+    - StructureDefinition/DiagnosticReportTelemonitoraggio
+    - StructureDefinition/EncounterTelemedicina
+    - StructureDefinition/MedicationRequestTelemedicina
+    - StructureDefinition/MedicationStatementTelemedicina
+    - StructureDefinition/ObservationTelemedicina
+    - StructureDefinition/ObservationTelemonitoraggioNarrative
+    - StructureDefinition/OrganizationFabbricante
+    - StructureDefinition/OrganizationT1
+    - StructureDefinition/OrganizationT2
+    - StructureDefinition/OrganizationT3
+    - StructureDefinition/PatientTelemonitoraggio
+    - StructureDefinition/PractitionerTelemonitoraggio
+    - StructureDefinition/PractitionerRoleTelemonitoraggio
+    - StructureDefinition/ProcedureTelemonitoraggio
+    - StructureDefinition/ServiceRequestTelemonitoraggio
+    - StructureDefinition/TimingTelemedicina
+  GroupF:
+    name: Estensioni
+    description: Estensioni custom definite per il profilo telemonitoraggio.
+    resources:
+    - StructureDefinition/actual-period
+    - StructureDefinition/address-dug
+    - StructureDefinition/address-official
+    - StructureDefinition/careplan-stato-type
+    - StructureDefinition/dati-fabbricante-device
+    - StructureDefinition/device-technical-check
+    - StructureDefinition/number-of-activities-per-cycle
+    - StructureDefinition/planned-end-date
+    - StructureDefinition/planned-start-date
+    - StructureDefinition/recordCertification
+    - StructureDefinition/Extension-serviceRequest-codeCodingType
+  GroupG:
+    name: Terminologia
+    description: CodeSystem e ValueSet utilizzati nel contesto di telemonitoraggio.
+    resources:
+    - CodeSystem/branca-prestazione
+    - CodeSystem/cs-careplan-edition-type
+    - CodeSystem/cs-mds-idStruttureInterne
+    - CodeSystem/cs-province-istat
+    - CodeSystem/cs-tipo-property-devicedefinition-tm
+    - CodeSystem/cs-tipo-ricetta
+    - CodeSystem/cs-tipoAlimentazione
+    - CodeSystem/cs-tipoCollegamento
+    - CodeSystem/csAmbitoTelemedicina
+    - CodeSystem/csTipologiaPiano
+    - CodeSystem/csspecialityPractitionerRole
+    - CodeSystem/diagnosi-icd9cm
+    - CodeSystem/dug
+    - CodeSystem/CodesystemCatalogoNazionalePrestazioni
+    - CodeSystem/CodesystemMinisteroSaluteASL
+    - CodeSystem/CsCatalogoNazionalePrestazioni
+    - CodeSystem/it-identifier-type
+    - CodeSystem/it-tipoEntita
+    - CodeSystem/istat-unitaAmministrativeTerritoriali
+    - CodeSystem/minsan-hsp
+    - CodeSystem/cs-asl
+    - ValueSet/TipologiaAttivitaPianoDiTelemonitoraggio
+    - ValueSet/ValueSetCatalogoNazionalePrestazioni
+    - ValueSet/VsCatalogoNazionalePrestazioni
+    - ValueSet/VstipoIdentificatore
+    - ValueSet/diagnosi-icd9cm-vs
+    - ValueSet/istat-dug
+    - ValueSet/minsan-asl
+    - ValueSet/minsan-idAziendeOspedaliere
+    - ValueSet/minsan-idStrutture
+    - ValueSet/minsan-idStruttureInterne
+    - ValueSet/specialita-mediche
+    - ValueSet/tipo-alimentazione
+    - ValueSet/tipo-collegamento
+    - ValueSet/tipologia-piano
+    - ValueSet/vs-anagrafi-regionali
+    - ValueSet/vs-careplan-edition-type
+    - ValueSet/vs-istat-provincia
+    - ValueSet/vs-istatcomune
+    - ValueSet/vs-tipo-property-devicedefinition-tm
+    - ValueSet/vs-tipo-ricetta
+    - ValueSet/vsAmbitoTelemedicina
+    - ValueSet/vsTipologiaDocumentale
+    - ValueSet/vsspecialityPractitionerRole
+  GroupH:
+    name: Esempi di telemonitoraggio
+    description: >-
+      Caso d’uso di follow-up di scompenso cardiaco in telemonitoraggio domiciliare: il paziente Maria Rossi viene arruolato in un percorso di telemonitoraggio e viene assegnato a un medico referente di cardiologia. Il servizio prevede l’uso di una bilancia connessa, uno sfigmomanometro e un pulsossimetro per la rilevazione giornaliera di peso, pressione arteriosa, frequenza cardiaca e saturazione di ossigeno. I dati vengono trasmessi alla piattaforma di telemedicina e raccolti in un report di rilevazione, che consente al team clinico di monitorare l’andamento del paziente e di redigere, al termine del percorso, una relazione finale di telemonitoraggio.
+    resources:
+    - ActivityDefinition/ad-pafc-quotidiane
+    - ActivityDefinition/ad-peso-quotidiano
+    - ActivityDefinition/ad-spo2-quotidiana
+    - AllergyIntolerance/allergia
+    - Bundle/BundlePianoDiTelemonitoraggio
+    - Bundle/BundleRelazioneFinale
+    - Bundle/BundleReportRilevazioni
+    - Bundle/BundleTesserinoDispositivo
+    - CarePlan/careplan-relfin-tm
+    - CarePlan/careplan-report-2025-11-09
+    - CarePlan/careplan-tm-1
+    - Composition/composition-piano-tm-1
+    - Composition/composition-relfin-tm
+    - Composition/composition-report-rilevazioni-2025-11-09
+    - Composition/composition-tesserinodisp
+    - Device/7cbbe77d-dcdb-409b-a215-pulsioss
+    - Device/device-bilancia
+    - Device/device-sfigmo
+    - Device/device-spo2
+    - DeviceDefinition/DevDef-Bilancia-B100
+    - DeviceDefinition/DevDef-Pulsossimetro-O50
+    - DeviceDefinition/DevDef-Sfigmo-P200
+    - DeviceUseStatement/7cbbe77d-dcdb-409b-a215-devusestat
+    - DocumentReference/allegato-pdf
+    - Encounter/encounter-relfin
+    - MedicationRequest/terapia-consigliata
+    - MedicationStatement/terapia-in-atto
+    - Observation/accertamenti-controlli
+    - Observation/anamnesi
+    - Observation/conclusioni
+    - Observation/confronto-prec-esami
+    - Observation/esame-obiettivo
+    - Observation/obs-diagnosi-tm
+    - Observation/obs-freqcard-2025-11-11
+    - Observation/obs-pa-2025-11-09
+    - Observation/obs-pa-2025-11-11
+    - Observation/obs-peso-2025-11-09
+    - Observation/obs-peso-2025-11-11
+    - Observation/obs-SpO2-2025-11-11
+    - Observation/obs-spo2-2025-11-09
+    - ObservationDefinition/obsdef-fc
+    - ObservationDefinition/obsdef-pad
+    - ObservationDefinition/obsdef-pas
+    - ObservationDefinition/obsdef-peso
+    - ObservationDefinition/obsdef-spo2
+    - Observation/prec-esame
+    - Observation/quesito-diagnostico
+    - Observation/referto
+    - Observation/suggerimenti-prescrittore
+    - ObservationDefinition/obsdef-fc
+    - ObservationDefinition/obsdef-pad
+    - ObservationDefinition/obsdef-pas
+    - ObservationDefinition/obsdef-peso
+    - ObservationDefinition/obsdef-spo2
+    - Organization/asl-roma-1
+    - Organization/osp-pertini
+    - Organization/uo-cardiologia-pertini
+    - Organization/OrgFab-AcmeHealth
+    - Patient/2e7e0fe3-f0bf-4e0a-8228-b8e7fcec8c82
+    - Practitioner/d37c3d0a-96d9-4de5-873c-68b6c1c64db2
+    - Practitioner/pract-bianchi
+    - PractitionerRole/9f1a2b87-7d4c-4a65-8fc7-e8b56f7312f5
+    - PractitionerRole/practrole-bianchi-tm
+    - Procedure/prestazione-tm
+    - Specimen/camp-prec-esame
 #
 #
 # The ImplementationGuide resource defines several other properties

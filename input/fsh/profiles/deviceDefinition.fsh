@@ -2,7 +2,7 @@ Profile: DeviceDefinitionTelemonitoraggio
 Parent: DeviceDefinition
 Id: DeviceDefinitionTelemonitoraggio
 Title: "DeviceDefinition - Telemonitoraggio"
-Description: "Profilo del DeviceDefinition per dispositivi di telemonitoraggio."
+Description: "Profilo del DeviceDefinition utilizzato per descrivere il modello di dispositivo impiegato nel telemonitoraggio. Consente di rappresentare il fabbricante, il modello e le proprietà tecniche necessarie alla configurazione e all'uso del dispositivo."
 * ^status = #draft
 * ^experimental = false
 

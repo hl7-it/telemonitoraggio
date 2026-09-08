@@ -58,6 +58,9 @@ Description: "Descrizione di Address con parti addizionali specifiche per gli in
 * district ^alias[0] = "Provincia"
 * district.extension contains
     $iso21090-SC-coding named codiceProvincia 0..1
+* district.extension[codiceProvincia].valueCoding from VsIstatProvincia (example)
+* district.extension[codiceProvincia].valueCoding.system 1..1
+* district.extension[codiceProvincia].valueCoding.code 1..1
 * district.extension[codiceProvincia] ^sliceName = "codiceProvincia"
 * district.extension[codiceProvincia] ^short = "Codice Provincia"
 * state ^short = "Sotto-unità dello stato (Regione)."

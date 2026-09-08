@@ -1,7 +1,7 @@
 Profile: ServiceRequestTelemonitoraggio
 Parent: ServiceRequest
 Id: ServiceRequestTelemonitoraggio
-Description: "Profilo base della ServiceRequest condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo della ServiceRequest utilizzato per rappresentare la richiesta di una prestazione sanitaria o di un servizio nel contesto della telemedicina."
 * ^version = "1.0.0"
 * ^status = #draft
 * ^date = "2024-04-29T16:08:42+02:00"

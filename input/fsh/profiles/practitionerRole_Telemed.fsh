@@ -2,7 +2,7 @@ Profile: PractitionerRoleTelemonitoraggio
 Parent: PractitionerRole
 Id: PractitionerRoleTelemonitoraggio
 Title: "PractitionerRoleTelemonitoraggio"
-Description: "Profilo base del PractitionerRole condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo del PractitionerRole utilizzato per rappresentare il ruolo professionale del personale sanitario coinvolto nella gestione dei percorsi di telemedicina e telemonitoraggio."
 * ^version = "0.1.0"
 * ^status = #active
 * ^jurisdiction = urn:iso:std:iso:3166#IT
@@ -15,7 +15,7 @@ Description: "Profilo base del PractitionerRole condiviso in tutti i documenti d
 * practitioner only Reference(PractitionerTelemonitoraggio)
 * practitioner ^short = "Dettagli dell'operatore"
 
-* organization only Reference(OrganizationT2)
+* organization only Reference(OrganizationT1 or OrganizationT2 or OrganizationT3)
 * organization ^short = "Organizzazione di Appartenenza"
 
 * code ^short = "Ruoli che questo professionista può svolgere"

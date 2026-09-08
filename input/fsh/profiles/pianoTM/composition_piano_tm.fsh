@@ -1,7 +1,7 @@
 Profile: CompositionPianoTM
 Parent: CompositionTelemedicina
 Id: CompositionPianoTM
-Description: "Profilo della Composition utilizzata nel contesto del Telemonitoraggio"
+Description: "Profilo della Composition utilizzato per strutturare il documento del Piano di Telemonitoraggio, aggregando le sezioni cliniche dedicate al piano di cura e alle diagnosi."
 * ^status = #draft
 * subject ^definition = "Il soggetto a cui si riferisce la Composition, ad esempio un paziente sottoposto a monitoraggio remoto"
 * title = "Piano di Telemonitoraggio" (exactly)

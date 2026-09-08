@@ -2,7 +2,7 @@
 Profile: OrganizationT2
 Parent: Organization
 Id: OrganizationT2
-Description: "Profilo base generico per Organization di tipo 2 (es. ospedale, distretto)"
+Description: "Profilo generico per le organizzazioni di livello strutturale intermedio, come ospedali, distretti o presidi sanitari, coinvolti nel processo di telemonitoraggio."
 * identifier ^short = "Codice del presidio"
 * identifier ^definition = "Identificativi di Organization usati per identificare l'Organization su diversi sistemi"
 * identifier 1..*

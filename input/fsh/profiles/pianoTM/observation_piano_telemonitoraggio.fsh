@@ -1,7 +1,7 @@
 Profile: ObservationPianoTelemonitoraggio
 Parent: ObservationTelemedicina
 Id: ObservationPianoTelemonitoraggio
-Description: "Profilo base di Observation condiviso in tutti i documenti di Telemedicina"
+Description: "Profilo di Observation utilizzato per rappresentare le diagnosi o le osservazioni cliniche associate al Piano di Telemonitoraggio."
 * ^version = "1.0.0"
 * ^status = #draft
 * ^experimental = true

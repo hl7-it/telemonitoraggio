@@ -1,7 +1,7 @@
 Profile: ObservationRelazioneFinaleTm
 Parent: ObservationTelemedicina
 Id: ObservationRelazioneFinaleTm
-Description: "Profilo di Observation nell'ambito della relazione finale di Telemonitoraggio"
+Description: "Profilo di Observation utilizzato per rappresentare i dati e i risultati clinici inclusi nella Relazione Finale di Telemonitoraggio."
 * ^version = "1.0.0"
 * ^status = #draft
 * ^experimental = true

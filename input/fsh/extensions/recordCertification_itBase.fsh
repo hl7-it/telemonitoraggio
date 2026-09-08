@@ -18,5 +18,5 @@ Context: Address, Patient, Patient.identifier
 * extension[when].value[x] only dateTime or Period
 * extension[who] ^short = "Entità Certificante"
 * extension[who].value[x] only CodeableConcept or Reference
-* extension[who].value[x] from $tipoCertificatore (extensible)
+//* extension[who].value[x] from $tipoCertificatore (extensible)
 * extension[rank].value[x] only decimal

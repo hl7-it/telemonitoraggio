@@ -48,12 +48,12 @@ Alias: $uri-idEni = http://hl7.it/fhir/telemonitoraggio/ValueSet/VstipoIdentific
 Alias: $uri-idStp = http://hl7.it/fhir/telemonitoraggio/ValueSet/VstipoIdentificatore
 Alias: $tipoIdentificatore = http://hl7.it/fhir/telemonitoraggio/ValueSet/VstipoIdentificatore
 Alias: $istat-dug = http://hl7.it/fhir/telemonitoraggio/CodeSystem/dug
-Alias: $tipoCertificatore = http://hl7.it/fhir/telemonitoraggio/ValueSet/tipoCertificatore
+//Alias: $tipoCertificatore = http://hl7.it/fhir/telemonitoraggio/ValueSet/tipoCertificatore
 
 // --- Encounter ---
 Alias: $ValueSet-encounter-class.html = http://terminology.hl7.org/ValueSet/encounter-class
 Alias: $cs-istat-comune = http://hl7.it/fhir/telemonitoraggio/CodeSystem/istat-unitaAmministrativeTerritoriali
-
+Alias: $cs-provincia = http://hl7.it/fhir/telemonitoraggio/CodeSystem/cs-province-istat
 // --- CodeSystem locali (esempi) ---
 //Alias: $catTM = http://example.it/fhir/CodeSystem/observation-category-telemonitoraggio
 //Alias: $csTipoAlimentazione = http://example.it/fhir/CodeSystem/tipoAlimentazione
