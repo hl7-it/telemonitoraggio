@@ -36,7 +36,7 @@
           <tr><td>Numero di attività per Ciclo</td><td>Numero di attività per Ciclo</td><td>ActivityDefinitionPianoTM</td><td>ActivityDefinition.extension[numberOfActivitiesPerCycle]</td></tr>
           <tr><td>Frequenza</td><td>Indicare la periodicità (1 ril/die, 2 ril/die, 2 ril/sett) / indicare "incontinuo" se è un telemonitoraggio incontinuo</td><td>ActivityDefinitionPianoTM</td><td>ActivityDefinition.timing[x].repeat.frequency</td></tr>
           <tr><td>Orario</td><td>Fascia orario di svolgimento dell'attività programmata</td><td>ActivityDefinitionPianoTM</td><td>ActivityDefinition.timing[x].repeat.timeOfDay</td></tr>
-          <tr><td>Parametri</td><td>Monitoraggio - Elenco dei parametri rilevati durante il monitoraggio</td><td>ActivityDefinitionPianoTM/ObservationDefinitionPianoTM</td><td>ActivityDefinition.observationRequirement.resolve().ofType(ObservationDefinition)</td></tr>
+          <tr><td>Parametri</td><td>Monitoraggio - Elenco dei parametri rilevati durante il monitoraggio</td><td>ActivityDefinitionPianoTM/ObservationDefinitionPianoTM</td><td>ObservationDefinition</td></tr>
         </tbody>
       </table>
     </div>

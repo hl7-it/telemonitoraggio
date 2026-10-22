@@ -29,14 +29,14 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>Diagnosi</td><td>Codice/i e descrizione/i delle diagnosi (Codifica ICD9-CM)</td><td>CompositionPianoTM/ObservationPianoTelemonitoraggio</td><td>Composition.section[diagnosi].entry.resolve().ofType(Observation).code.coding+text</td></tr>
+          <tr><td>Diagnosi</td><td>Codice/i e descrizione/i delle diagnosi (Codifica ICD9-CM)</td><td>CompositionPianoTM/ObservationPianoTelemonitoraggio</td><td>Observation.code.coding+text</td></tr>
           <tr><td>Data firma</td><td>Data di firma del documento</td><td>CompositionPianoTM</td><td>Composition.attester[legalAuthenticator].time</td></tr>
-          <tr><td>Codice fiscale medico firmatario</td><td>Codice fiscale medico firmatario</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio</td><td>Composition.attester[legalAuthenticator].party.resolve().ofType(PractitionerRole).identifier</td></tr>
-          <tr><td>Nome medico firmatario</td><td>Nome medico</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/PractitionerTelemonitoraggio</td><td>Composition.attester[legalAuthenticator].party.resolve().ofType(PractitionerRole).practitioner.resolve().name.given</td></tr>
-          <tr><td>Cognome medico firmatario</td><td>Cognome medico</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/PractitionerTelemonitoraggio</td><td>Composition.attester[legalAuthenticator].party.resolve().ofType(PractitionerRole).practitioner.resolve().name.family</td></tr>
-          <tr><td>Struttura medico firmatario</td><td>Codice e descrizione struttura di appartenenza del medico firmatario</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td>Composition.attester[legalAuthenticator].party.resolve().ofType(PractitionerRole).organization.resolve().ofType(Organization).identifier+name</td></tr>
+          <tr><td>Codice fiscale medico firmatario</td><td>Codice fiscale medico firmatario</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio</td><td>PractitionerRole.identifier</td></tr>
+          <tr><td>Nome medico firmatario</td><td>Nome medico</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/PractitionerTelemonitoraggio</td><td>Practitioner.name.given</td></tr>
+          <tr><td>Cognome medico firmatario</td><td>Cognome medico</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/PractitionerTelemonitoraggio</td><td>Practitioner.name.family</td></tr>
+          <tr><td>Struttura medico firmatario</td><td>Codice e descrizione struttura di appartenenza del medico firmatario</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td>Organization.identifier+name</td></tr>
           <tr><td>Codice e descrizione struttura del medico firmatario del piano</td><td>Codice e descrizione struttura del medico firmatario del piano</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio</td><td>Composition.attester[legalAuthenticator].party.resolve().organization.identifier + name</td></tr>
-          <tr><td>Tipologia struttura del medico firmatario del piano</td><td>Tipologia struttura medico firmatario (ASL/AO etc)</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td>Composition.attester[legalAuthenticator].party.resolve().ofType(PractitionerRole).organization.resolve().ofType(Organization).type</td></tr>
+          <tr><td>Tipologia struttura del medico firmatario del piano</td><td>Tipologia struttura medico firmatario (ASL/AO etc)</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td>Organization.type</td></tr>
           <tr><td>Presidio</td><td>Presidio di appartenenza del medico firmatario</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td style="background-color:yellow;">Composition.attester[legalAuthenticator].party.resolve().ofType(PractitionerRole).organization.resolve().ofType(Organization)</td></tr>
         </tbody>
       </table>

@@ -29,7 +29,7 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>Parametri</td><td>Monitoraggio - Elenco dei parametri rilevati durante il monitoraggio</td><td>ActivityDefinitionPianoTM/ObservationDefinitionPianoTM</td><td>ActivityDefinition.observationRequirement.resolve().ofType(ObservationDefinition)</td></tr>
+          <tr><td>Parametri</td><td>Monitoraggio - Elenco dei parametri rilevati durante il monitoraggio</td><td>ActivityDefinitionPianoTM/ObservationDefinitionPianoTM</td><td>ObservationDefinition</td></tr>
           <tr><td>Tipo di rilevazione</td><td>Monitoraggio - Intermediato, ciclo chiuso (interoperabilità diretta)</td><td>ObservationDefinitionPianoTM</td><td>ObservationDefinition.category</td></tr>
           <tr><td>SogliaAllarme</td><td>Monitoraggio - Soglia di allarme configurata sullo strumento</td><td>ObservationDefinitionPianoTM</td><td>ObservationDefinition.qualifiedInterval.range</td></tr>
           <tr><td>Regole</td><td>Monitoraggio - Testo descrittivo delle regole di comportamento in violazione delle soglie</td><td>ObservationDefinitionPianoTM</td><td>ObservationDefinition.qualifiedInterval.condition</td></tr>

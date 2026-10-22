@@ -29,9 +29,9 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>Cognome altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>Cognome altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>EncounterRelazioneFinaleTm / PractitionerTelemonitoraggio</td><td>Encounter.participant.individual.resolve().ofType(Practitioner).name.family</td></tr>
-          <tr><td>Nome altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>Nome altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>EncounterRelazioneFinaleTm / PractitionerTelemonitoraggio</td><td>Encounter.participant.individual.resolve().ofType(Practitioner).name.given</td></tr>
-          <tr><td>Codice fiscale altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>Codice fiscale altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>EncounterRelazioneFinaleTm / PractitionerTelemonitoraggio</td><td>Encounter.participant.individual.resolve().ofType(Practitioner).identifier</td></tr>
+          <tr><td>Cognome altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>Cognome altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>EncounterRelazioneFinaleTm / PractitionerTelemonitoraggio</td><td>Practitioner.name.family</td></tr>
+          <tr><td>Nome altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>Nome altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>EncounterRelazioneFinaleTm / PractitionerTelemonitoraggio</td><td>Practitioner.name.given</td></tr>
+          <tr><td>Codice fiscale altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>Codice fiscale altra figura tecnica coinvolta nell'esecuzione della procedura</td><td>EncounterRelazioneFinaleTm / PractitionerTelemonitoraggio</td><td>Practitioner.identifier</td></tr>
           <tr><td>Codice Nosologico</td><td>Codice Nosologico</td><td>EncounterRelazioneFinaleTm</td><td>Encounter.identifier[codiceNosologico]</td></tr>
           <tr><td>Provenienza</td><td>Provenienza (es PS, Reparto)</td><td>EncounterRelazioneFinaleTm</td><td>Encounter.class</td></tr>
           <tr><td>Disciplina</td><td>Disciplina specialistica ambulatoriale</td><td>EncounterRelazioneFinaleTm</td><td>Encounter.type</td></tr>
