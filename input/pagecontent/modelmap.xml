@@ -194,7 +194,7 @@
                         <td>Organization Mapping</td>
                     </tr>
                     <tr>
-                        <td><code>EncounterTelemedicina</code></td>
+                        <td><code>EncounterTelemonitoraggio</code></td>
                         <td>Evento clinico o assistenziale legato alla telemedicina.</td>
                         <td>Encounter Mapping</td>
                     </tr>
@@ -204,7 +204,7 @@
                         <td>Appointment Mapping</td>
                     </tr>
                     <tr>
-                        <td><code>ObservationTelemedicina</code> / <code>ObservationTelemonitoraggioNarrative</code></td>
+                        <td><code>ObservationTelemonitoraggio</code> / <code>ObservationTelemonitoraggioNarrative</code></td>
                         <td>Parametro vitale o osservazione clinica rilevata durante il telemonitoraggio, inclusi i dati testuali/narrativi.</td>
                         <td>Observation Mapping</td>
                     </tr>

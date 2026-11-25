@@ -7,13 +7,15 @@ Description: "Profilo della Composition utilizzato per strutturare il Report Ril
 * ^status = #draft
 * type = $loinc#64296-7 (exactly)
 
-* encounter only Reference(EncounterTelemedicina)
+* encounter only Reference(EncounterTelemonitoraggio)
 
 * section ^slicing.discriminator.type = #value
 * section ^slicing.discriminator.path = "code"
 * section ^slicing.rules = #open
 * section contains
-    pianoDiCura 0..1   
+    pianoDiCura 0..1
+
+* section.entry 1..
 * section[pianoDiCura] ^sliceName = "pianoDiCura"
 * section[pianoDiCura].code = $loinc#18776-5 (exactly)
-* section[pianoDiCura].entry only Reference(CarePlanReportRilevazioneTM)
+* section[pianoDiCura].entry only Reference(CarePlanPianoDiCuraTelemonitoraggio)

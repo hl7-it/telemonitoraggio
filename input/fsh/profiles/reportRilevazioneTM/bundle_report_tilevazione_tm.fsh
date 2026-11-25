@@ -15,9 +15,11 @@ Description: "Profilo Bundle utilizzato per il documento di Report Rilevazione d
     observation 0..* and
     practitionerRole 0..* and
     practitioner 0..*
+
+* entry.resource 1..    
 * entry[composition].resource only CompositionReportRilevazioneTM
 * entry[patient].resource only PatientTelemonitoraggio
-* entry[carePlan].resource only CarePlanReportRilevazioneTM
-* entry[observation].resource only ObservationTelemedicina
+* entry[carePlan].resource only CarePlanPianoDiCuraTelemonitoraggio
+* entry[observation].resource only ObservationTelemonitoraggio
 * entry[practitionerRole].resource only PractitionerRoleTelemonitoraggio
 * entry[practitioner].resource only PractitionerTelemonitoraggio

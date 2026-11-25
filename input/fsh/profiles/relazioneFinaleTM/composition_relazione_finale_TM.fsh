@@ -6,7 +6,7 @@ Description: "Profilo della Composition utilizzato per strutturare la Relazione 
 * title = "Relazione Finale di Telemonitoraggio" (exactly)
 * type = $loinc#53576-5 (exactly)
 * event.code ^short = "Tipologia di accesso"
-* encounter only Reference(EncounterRelazioneFinaleTm)
+* encounter only Reference(EncounterTelemonitoraggio)
 * section ^slicing.discriminator.type = #value
 * section ^slicing.discriminator.path = "code"
 * section ^slicing.rules = #open
@@ -24,12 +24,14 @@ Description: "Profilo della Composition utilizzato per strutturare la Relazione 
     accertamentiControlliConsigliati 0..1 and
     conclusioni 0..1 and
     allegati 0..1
+
 * section[pianoDiCura] ^sliceName = "pianoDiCura"
 * section[pianoDiCura].code = $loinc#18776-5 (exactly)
-* section[pianoDiCura].entry only Reference(CarePlanRelazioneFinaleTM)
+* section[pianoDiCura].entry 1..
+* section[pianoDiCura].entry only Reference(CarePlanPianoDiCuraTelemonitoraggio)
 * section[quesitoDiagnostico] ^sliceName = "quesitoDiagnostico"
 * section[quesitoDiagnostico].code = $loinc#29299-5 (exactly)
-* section[quesitoDiagnostico].entry only Reference(ObservationTelemedicina)
+* section[quesitoDiagnostico].entry only Reference(ObservationTelemonitoraggio)
 * section[inquadramentoClinicoIniziale] ^sliceName = "inquadramentoClinicoIniziale"
 * section[inquadramentoClinicoIniziale].code = $loinc#47039-3 (exactly)
 * section[inquadramentoClinicoIniziale].section ^slicing.discriminator.type = #value
@@ -42,7 +44,7 @@ Description: "Profilo della Composition utilizzato per strutturare la Relazione 
     esameObiettivo 0..1
 * section[inquadramentoClinicoIniziale].section[anamnesi] ^sliceName = "anamnesi"
 * section[inquadramentoClinicoIniziale].section[anamnesi].code = $loinc#11329-0  
-* section[inquadramentoClinicoIniziale].section[anamnesi].entry only Reference(ObservationTelemedicina)
+* section[inquadramentoClinicoIniziale].section[anamnesi].entry only Reference(ObservationTelemonitoraggio)
 //* section[inquadramentoClinicoIniziale].section[anamnesi] obeys sec-obs-code-match
 * section[inquadramentoClinicoIniziale].section[allergie] ^sliceName = "allergie"
 * section[inquadramentoClinicoIniziale].section[allergie].code = $loinc#48765-2 (exactly)
@@ -52,39 +54,39 @@ Description: "Profilo della Composition utilizzato per strutturare la Relazione 
 * section[inquadramentoClinicoIniziale].section[terapiaFarmacologicaInAtto].entry only Reference(MedicationStatementTelemedicina)
 * section[inquadramentoClinicoIniziale].section[esameObiettivo] ^sliceName = "esameObiettivo"
 * section[inquadramentoClinicoIniziale].section[esameObiettivo].code = $loinc#29545-1 (exactly)
-* section[inquadramentoClinicoIniziale].section[esameObiettivo].entry only Reference(ObservationTelemedicina)
+* section[inquadramentoClinicoIniziale].section[esameObiettivo].entry only Reference(ObservationTelemonitoraggio)
 //* section[inquadramentoClinicoIniziale].section[esameObiettivo] obeys sec-obs-code-match
 * section[precedentiEsamiEseguiti] ^sliceName = "precedentiEsamiEseguiti"
 * section[precedentiEsamiEseguiti].code = $loinc#30954-2 (exactly)
-* section[precedentiEsamiEseguiti].entry only Reference(ObservationTelemedicina)
+* section[precedentiEsamiEseguiti].entry only Reference(ObservationTelemonitoraggio)
 //* section[precedentiEsamiEseguiti] obeys sec-obs-code-match
 * section[confrontoPrecedentiEsamiEseguiti] ^sliceName = "confrontoPrecedentiEsamiEseguiti"
 * section[confrontoPrecedentiEsamiEseguiti].code = $loinc#93126-1 (exactly)
-* section[confrontoPrecedentiEsamiEseguiti].entry only Reference(ObservationTelemedicina)
+* section[confrontoPrecedentiEsamiEseguiti].entry only Reference(ObservationTelemonitoraggio)
 //* section[confrontoPrecedentiEsamiEseguiti] obeys sec-obs-code-match
 * section[prestazioni] ^sliceName = "prestazioni"
 * section[prestazioni].code = $loinc#62387-6 (exactly)
 * section[prestazioni].entry only Reference(ProcedureTelemonitoraggio)
 * section[diagnosi] ^sliceName = "diagnosi"
 * section[diagnosi].code = $loinc#29548-5 (exactly)
-* section[diagnosi].entry only Reference(ObservationTelemedicina)
+* section[diagnosi].entry only Reference(ObservationTelemonitoraggio)
 * section[referto] ^sliceName = "referto"
 * section[referto].code = $loinc#47045-0 (exactly)
-* section[referto].entry only Reference(ObservationTelemedicina)
+* section[referto].entry only Reference(ObservationTelemonitoraggio)
 //* section[referto] obeys sec-obs-code-match
 * section[terapiaFarmacologicaConsigliata] ^sliceName = "terapiaFarmacologicaConsigliata"
 * section[terapiaFarmacologicaConsigliata].code = $loinc#93341-6 (exactly)
 * section[terapiaFarmacologicaConsigliata].entry only Reference(MedicationRequestTelemedicina)
 * section[suggerimentiPerMedicoPrescrittore] ^sliceName = "suggerimentiPerMedicoPrescrittore"
 * section[suggerimentiPerMedicoPrescrittore].code = $loinc#62385-0 (exactly)
-* section[suggerimentiPerMedicoPrescrittore].entry only Reference(ObservationTelemedicina)
+* section[suggerimentiPerMedicoPrescrittore].entry only Reference(ObservationTelemonitoraggio)
 //* section[suggerimentiPerMedicoPrescrittore] obeys sec-obs-code-match
 * section[accertamentiControlliConsigliati] ^sliceName = "accertamentiControlliConsigliati"
 * section[accertamentiControlliConsigliati].code = $loinc#80615-8 (exactly)
-* section[accertamentiControlliConsigliati].entry only Reference(ObservationTelemedicina)
+* section[accertamentiControlliConsigliati].entry only Reference(ObservationTelemonitoraggio)
 //* section[accertamentiControlliConsigliati] obeys sec-obs-code-match
 * section[conclusioni] ^sliceName = "conclusioni"
-* section[conclusioni].entry only Reference(ObservationTelemedicina)
+* section[conclusioni].entry only Reference(ObservationTelemonitoraggio)
 * section[conclusioni].code = $loinc#55110-1  
 //* section[conclusioni] obeys sec-obs-code-match
 * section[allegati] ^sliceName = "allegati"

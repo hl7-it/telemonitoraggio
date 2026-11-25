@@ -23,7 +23,7 @@ Description: "Profilo del CarePlan utilizzato nel contesto del Piano di Teleassi
 
 * activity ^short = "Azione da attuare come parte del piano"
 * activity ^definition = "Identifica un'azione pianificata da attuare come parte del piano."
-* activity.outcomeReference only Reference(ObservationTelemedicina)
+* activity.outcomeReference only Reference(ObservationTelemonitoraggio)
 * activity.outcomeReference ^short = "parametro rilevato"
 * activity.reference only Reference(ServiceRequest)
 * activity.detail.instantiatesCanonical only Canonical(ActivityDefinition)

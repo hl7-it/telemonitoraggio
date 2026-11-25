@@ -61,7 +61,7 @@ Title: "CompositionReportRilevazione"
 // =======================================
 
 Instance: CarePlanReportRilevazione
-InstanceOf: CarePlanReportRilevazioneTM
+InstanceOf: CarePlanPianoDiCuraTelemonitoraggio
 Usage: #example
 Title: "CareplanReportRilevazioni"
 Description: "Esempio di Careplan nel contesto del report rilevazione di telemonitoraggio"
@@ -93,10 +93,10 @@ Description: "Esempio di Careplan nel contesto del report rilevazione di telemon
 
 
 // =======================
-// PESO (ObservationTelemedicina)
+// PESO (ObservationTelemonitoraggio)
 // =======================
 Instance: ObsPeso-2025-11-09
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Usage: #example
 Description: "Esempio di osservazione per il peso corporeo"
 Title: "Peso corporeo - 09/11/2025"
@@ -117,10 +117,10 @@ Title: "Peso corporeo - 09/11/2025"
 
 
 // =======================
-// PRESSIONE ARTERIOSA (panel) (ObservationTelemedicina)
+// PRESSIONE ARTERIOSA (panel) (ObservationTelemonitoraggio)
 // =======================
 Instance: ObsPA-2025-11-09
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Usage: #example
 Description: "Esempio di osservazione per la pressione arteriosa"
 Title: "Pressione arteriosa - 09/11/2025"
@@ -149,10 +149,10 @@ Title: "Pressione arteriosa - 09/11/2025"
 * category[0] = http://terminology.hl7.org/CodeSystem/observation-category#vital-signs
 
 // =======================
-// SpO2 (ObservationTelemedicina)
+// SpO2 (ObservationTelemonitoraggio)
 // =======================
 Instance: ObsSpO2-2025-11-09
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Usage: #example
 Description: "Esempio di osservazione per la saturazione di ossigeno"
 Title: "SpO₂ - 09/11/2025"

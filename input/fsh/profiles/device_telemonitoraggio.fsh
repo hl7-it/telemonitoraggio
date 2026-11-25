@@ -5,7 +5,7 @@ Description: "Profilo base del Device utilizzato per rappresentare i dispositivi
 * ^status = #draft
 * ^experimental = false
 * ^date = "2024-04-29T16:08:42+02:00"
-* extension contains DeviceTechnicalCheck named technicalCheck 0..*
+* extension contains availabiltyStatus named availabiltyStatus 0..*
 * identifier ^short = "Identificativo business del Device"
 * identifier ^definition = "Descrive identificativi business per la risorsa"
 * udiCarrier ^short = "L'UDI utilizza il formato “identificazione automatica e raccolta dei dati” (AIDC), ad esempio codici a barre lineari o 2D e l'identificativo del dispositivo UDI (UDI-DI) utilizza un formato leggibile dall'uomo"
@@ -45,3 +45,5 @@ Description: "Profilo base del Device utilizzato per rappresentare i dispositivi
 * property contains tipoCollegamento 0..1
 * property[tipoCollegamento] ^sliceName = "tipoCollegamento"
 * property[tipoCollegamento].valueCode from tipo-collegamento (example)
+
+

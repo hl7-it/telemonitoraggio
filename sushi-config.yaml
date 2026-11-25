@@ -205,16 +205,13 @@ groups:
     resources:
     - StructureDefinition/BundleRelazioneFinaleTM
     - StructureDefinition/CompositionRelazioneFinaleTelemonitoraggio
-    - StructureDefinition/CarePlanRelazioneFinaleTM
     - StructureDefinition/SpecimenRelazioneFinaleTm
-    - StructureDefinition/EncounterRelazioneFinaleTm
     - StructureDefinition/ObservationRelazioneFinaleTm
   GroupC:
     name: Profili Report Rilevazione Telemonitoraggio
     description: Profili utilizzati nel contesto del Report Rilevazione Telemonitoraggio
     resources:
     - StructureDefinition/BundleReportRilevazioniTM
-    - StructureDefinition/CarePlanReportRilevazioneTM
     - StructureDefinition/CompositionReportRilevazioneTM
   GroupD:
     name: Profili Tesserino Dispositivi Telemonitoraggio
@@ -229,17 +226,16 @@ groups:
     resources:
     - StructureDefinition/AddressItTelemedicina
     - StructureDefinition/AllergyIntoleranceTelemedicina
-    - StructureDefinition/AppointmentTelemedicina
     - StructureDefinition/CarePlanPianoDiCuraTM
     - StructureDefinition/CompositionTelemedicina
     - StructureDefinition/ConditionTelemonitoraggio
     - StructureDefinition/DeviceDefinitionTelemonitoraggio
     - StructureDefinition/DeviceTelemonitoraggio
     - StructureDefinition/DiagnosticReportTelemonitoraggio
-    - StructureDefinition/EncounterTelemedicina
+    - StructureDefinition/EncounterTelemonitoraggio
     - StructureDefinition/MedicationRequestTelemedicina
     - StructureDefinition/MedicationStatementTelemedicina
-    - StructureDefinition/ObservationTelemedicina
+    - StructureDefinition/ObservationTelemonitoraggio
     - StructureDefinition/ObservationTelemonitoraggioNarrative
     - StructureDefinition/OrganizationFabbricante
     - StructureDefinition/OrganizationT1
@@ -260,7 +256,6 @@ groups:
     - StructureDefinition/address-official
     - StructureDefinition/careplan-stato-type
     - StructureDefinition/dati-fabbricante-device
-    - StructureDefinition/device-technical-check
     - StructureDefinition/number-of-activities-per-cycle
     - StructureDefinition/planned-end-date
     - StructureDefinition/planned-start-date

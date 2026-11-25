@@ -1,7 +1,7 @@
 //**********Misurazione peso**********
 Instance: RilevazionePeso
-InstanceOf: ObservationTelemedicina
-Description: "Esempio di ObservationTelemedicina relativa al peso corporeo rilevato nel contesto del Telemonitoraggio"
+InstanceOf: ObservationTelemonitoraggio
+Description: "Esempio di ObservationTelemonitoraggio relativa al peso corporeo rilevato nel contesto del Telemonitoraggio"
 Title: "Peso corporeo - 11/11/2025"
 Usage: #example
 * id = "obs-peso-2025-11-11"
@@ -17,8 +17,8 @@ Usage: #example
 
 //**********Misurazione pressione **********
 Instance: RilevazionePressione
-InstanceOf: ObservationTelemedicina
-Description: "Esempio di ObservationTelemedicina relativa alla pressione rilevata nel contesto del Telemonitoraggio"
+InstanceOf: ObservationTelemonitoraggio
+Description: "Esempio di ObservationTelemonitoraggio relativa alla pressione rilevata nel contesto del Telemonitoraggio"
 Title: "Pressione - 11/11/2025"
 * id = "obs-pa-2025-11-11"
 * status = #final
@@ -46,8 +46,8 @@ Title: "Pressione - 11/11/2025"
 
 //**********Misurazione frequenza cardiaca**********
 Instance: RilevazioneFrequenzaCardiaca
-InstanceOf: ObservationTelemedicina
-Description: "Esempio di ObservationTelemedicina relativa alla frequenza cardiaca rilevata nel contesto del Telemonitoraggio"
+InstanceOf: ObservationTelemonitoraggio
+Description: "Esempio di ObservationTelemonitoraggio relativa alla frequenza cardiaca rilevata nel contesto del Telemonitoraggio"
 Title: "Frequenza cardiaca - 11/11/2025"
 Usage: #example
 * id = "obs-freqcard-2025-11-11"
@@ -63,8 +63,8 @@ Usage: #example
 
 //**********Misurazione SpO2**********
 Instance: RilevazioneSpO2
-InstanceOf: ObservationTelemedicina
-Description: "Esempio di ObservationTelemedicina relativa alla SpO2 rilevata nel contesto del Telemonitoraggio"
+InstanceOf: ObservationTelemonitoraggio
+Description: "Esempio di ObservationTelemonitoraggio relativa alla SpO2 rilevata nel contesto del Telemonitoraggio"
 Title: "SpO2 - 11/11/2025"
 Usage: #example
 * id = "obs-SpO2-2025-11-11"
@@ -106,7 +106,7 @@ Usage: #example
 
 //**********Care Plan Relazione finale di telemonitoraggio**********
 Instance: CarePlanRelazioneFinale
-InstanceOf: CarePlanRelazioneFinaleTM
+InstanceOf: CarePlanPianoDiCuraTelemonitoraggio
 Description: "Esempio di CarePlan nel contesto della Relazione finale di Telemonitoraggio"
 Usage: #example
 
@@ -306,7 +306,7 @@ Description: "Esempio di Bundle nel contesto della Relazione finale di Telemonit
 
 // Quesito diagnostico (motivazione/quesito del referto)
 Instance: QuesitoDiagnosticoTM
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Description: "Esempio di quesito diagnostico"
 Usage: #example
 * id = "quesito-diagnostico"
@@ -319,7 +319,7 @@ Usage: #example
 
 // Inquadramento clinico iniziale — Anamnesi
 Instance: AnamnesiInizialeTM
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Description: "Esempio di anamnesi"
 Usage: #example
 * id = "anamnesi"
@@ -355,7 +355,7 @@ Usage: #example
 
 // Inquadramento clinico iniziale — Esame obiettivo
 Instance: EsameObiettivoInizialeTM
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Description: "Esempio di esame obiettivo"
 Usage: #example
 * id = "esame-obiettivo"
@@ -368,7 +368,7 @@ Usage: #example
 
 // Confronto con precedenti esami eseguiti
 Instance: ConfrontoPrecedentiEsamiTM
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Description: "Esempio di confronto con precedenti esami eseguiti"
 Usage: #example
 * id = "confronto-prec-esami"
@@ -393,7 +393,7 @@ Usage: #example
 
 // Referto (sintesi narrativa strutturata)
 Instance: RefertoSintesiTM
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Description: "Esempio di referto"
 Usage: #example
 * id = "referto"
@@ -419,7 +419,7 @@ Usage: #example
 
 // Suggerimenti per medico prescrittore
 Instance: SuggerimentiPrescrittoreTM
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Description: "Esempio di suggerimenti dal medico prescrittore"
 Usage: #example
 * id = "suggerimenti-prescrittore"
@@ -432,7 +432,7 @@ Usage: #example
 
 // Accertamenti/controlli consigliati
 Instance: AccertamentiControlliTM
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Description: "Esempio di accertamenti e controlli consigliati"
 Usage: #example
 * id = "accertamenti-controlli"
@@ -444,7 +444,7 @@ Usage: #example
 
 // Conclusioni
 Instance: ConclusioniTM
-InstanceOf: ObservationTelemedicina
+InstanceOf: ObservationTelemonitoraggio
 Description: "Esempio di conclusioni"
 Usage: #example
 * id = "conclusioni"
@@ -469,7 +469,7 @@ Usage: #example
 
 
 Instance: EncounterRelazioneFinale
-InstanceOf: EncounterRelazioneFinaleTm
+InstanceOf: EncounterTelemonitoraggio
 Usage: #example
 Description: "Esempio di encounter che descrive l'episodio di telemonitoraggio del caso d'uso HFrEF (Tipo I)"
 * id = "encounter-relfin"

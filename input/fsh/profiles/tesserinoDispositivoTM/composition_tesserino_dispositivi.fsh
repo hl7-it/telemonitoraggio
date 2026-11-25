@@ -5,7 +5,7 @@ Description: "Profilo della Composition utilizzato per strutturare il Tesserino 
 * ^status = #draft
 // Capire come gestire il type (non è possibie mettere 0..1)
 // * type 0..1
-* encounter only Reference(EncounterTelemedicina)
+* encounter only Reference(EncounterTelemonitoraggio)
 * section ^slicing.discriminator.type = #value
 * section ^slicing.discriminator.path = "code"
 * section ^slicing.rules = #open
@@ -13,3 +13,4 @@ Description: "Profilo della Composition utilizzato per strutturare il Tesserino 
 * section[informazioniDevice] ^sliceName = "informazioniDevice"
 * section[informazioniDevice].code = $loinc#104972-5 (exactly)
 * section[informazioniDevice].entry only Reference(DeviceUseStatementTelemonitoraggio)
+

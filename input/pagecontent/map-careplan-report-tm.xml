@@ -30,8 +30,8 @@
         </thead>
         <tbody>
           <tr><td>Codice identificativo del piano</td><td>Codice identificativo del piano</td><td>CarePlanReportRilevazioneTM</td><td>CarePlan.identifier</td></tr>
-          <tr><td>Parametro</td><td>Parametro di cui devono essere effettuate le rilevazioni secondo il piano di telemonitoraggio prescritto</td><td>CarePlanReportRilevazioneTM / ObservationTelemedicina</td><td>Observation</td></tr>
-          <tr><td>Data rilevazione</td><td>Data di prima rilevazione del parametro</td><td>CarePlanReportRilevazioneTM / ObservationTelemedicina</td><td>Observation.effective[x]</td></tr>
+          <tr><td>Parametro</td><td>Parametro di cui devono essere effettuate le rilevazioni secondo il piano di telemonitoraggio prescritto</td><td>CarePlanReportRilevazioneTM / ObservationTelemonitoraggio</td><td>Observation</td></tr>
+          <tr><td>Data rilevazione</td><td>Data di prima rilevazione del parametro</td><td>CarePlanReportRilevazioneTM / ObservationTelemonitoraggio</td><td>Observation.effective[x]</td></tr>
         </tbody>
       </table>
     </div>

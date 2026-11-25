@@ -22,24 +22,23 @@ Description: "Profilo del Bundle utilizzato per rappresentare la Relazione Final
     allergyIntolerance 0..* and
     procedure 0..* and
     device 0..* and
-    // location 0..* and
     specimen 0..* and
     medicationStatement 0..* and
     documentReference 0..*
 
+* entry.resource 1..1
 * entry[composition].resource only CompositionRelazioneFinaleTelemonitoraggio
 * entry[patient].resource only PatientTelemonitoraggio
-* entry[carePlan].resource only CarePlanRelazioneFinaleTM
+* entry[carePlan].resource only CarePlanPianoDiCuraTelemonitoraggio
 * entry[practitionerRole].resource only PractitionerRoleTelemonitoraggio
 * entry[practitioner].resource only PractitionerTelemonitoraggio
 * entry[organization].resource only OrganizationT1
 * entry[medicationRequest].resource only MedicationRequest
-* entry[encounter].resource only EncounterRelazioneFinaleTm
-* entry[observation].resource only ObservationTelemedicina
+* entry[encounter].resource only EncounterTelemonitoraggio
+* entry[observation].resource only ObservationTelemonitoraggio
 * entry[allergyIntolerance].resource only AllergyIntoleranceTelemedicina
 * entry[procedure].resource only ProcedureTelemonitoraggio
 * entry[device].resource only DeviceTelemonitoraggio
-//* entry[location].resource only Location
 * entry[specimen].resource only Specimen
 * entry[medicationStatement].resource only MedicationStatementTelemedicina
 * entry[documentReference].resource only DocumentReference

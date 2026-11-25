@@ -499,7 +499,7 @@ Usage: #example
 * code.text = "Scompenso cardiaco"
 * subject = Reference(PatientTelemonitoraggioExample)
 * effectiveDateTime = "2025-11-07"
-// preferibile referenziare il ruolo se il profilo ObservationTelemedicina lo consente
+// preferibile referenziare il ruolo se il profilo ObservationTelemonitoraggio lo consente
 * performer[0] = Reference(RoleMedicoBianchiTM)
 // facoltativo: mantenere un mapping clinico descrittivo nel value
 * valueCodeableConcept.text = "Scompenso cardiaco a frazione di eiezione ridotta (HFrEF)"

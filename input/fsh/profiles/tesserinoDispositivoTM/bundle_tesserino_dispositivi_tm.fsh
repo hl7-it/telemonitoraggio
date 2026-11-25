@@ -14,13 +14,11 @@ Description: "Profilo del Bundle utilizzato per rappresentare il Tesserino Dispo
     patient 1..1 and 
     practitionerRole 0..* and
     deviceUseStatement 0..* 
-    // condition 0..* and
-    // procedure 0..* and
-    // organization 0..*
+
+* w
 * entry[composition].resource only CompositionTesserinoDispositiviTM
 * entry[device].resource only DeviceTelemonitoraggio
 * entry[patient].resource only PatientTelemonitoraggio
 * entry[practitionerRole].resource only PractitionerTelemonitoraggio
 * entry[deviceUseStatement].resource only DeviceUseStatementTelemonitoraggio
-// * entry[procedure].resource only ProcedureTelemonitoraggio
-// * entry[organization].resource only OrganizationT2
+
