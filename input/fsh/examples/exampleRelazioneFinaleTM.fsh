@@ -389,7 +389,7 @@ Usage: #example
 * subject = Reference(PatientTelemonitoraggioExample)
 * performedPeriod.start = "2025-11-07"
 * performedPeriod.end = "2025-12-07"
-* code = CsCatalogoNazionalePrestazioni#89.17.3 "MONITORAGGIO CARDIORESPIRATORIO NOTTURNO COMPLETOPer studio apnee"
+* code = CsCatalogoNazionalePrestazioni#89.17.3 "MONITORAGGIO CARDIORESPIRATORIO NOTTURNO COMPLETO Per studio apnee"
 
 // Referto (sintesi narrativa strutturata)
 Instance: RefertoSintesiTM
@@ -480,7 +480,7 @@ Description: "Esempio di encounter che descrive l'episodio di telemonitoraggio d
 * status = #finished
 * class = http://terminology.hl7.org/CodeSystem/v3-ActCode#VR
 
-* type[0] = http://snomed.info/sct#394579002 "Cardiology (qualifier value)"
+* type[0] = csspecialityPractitionerRole#08 "Cardiologia"
 
 * subject = Reference(PatientTelemonitoraggioExample)
 
