@@ -29,32 +29,32 @@
     <property>
         <code value="regione"/>
         <description value="Proprietà che identifica la regione di appartenenza dell'ASL"/>        
-        <type value="string"/>
+        <type value="code"/>
     </property>
     <property>
         <code value="comune"/>
         <description value="Proprietà che identifica il comune di appartenenza dell'ASL"/>
-        <type value="string"/>
+        <type value="code"/>
     </property>
     <property>
         <code value="provincia"/>
         <description value="Proprietà che identifica la provincia di appartenenza dell'ASL"/>
-        <type value="string"/>
+        <type value="code"/>
     </property>
     <concept>
         <code value="010203"/>
         <display value="TO3"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="001090"/>
+            <valueCode value="001090"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="001"/>
+            <valueCode value="001"/>
         </property>
     </concept>
     <concept>
@@ -62,15 +62,15 @@
         <display value="TO4"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="001082"/>
+            <valueCode value="001082"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="001"/>
+            <valueCode value="001"/>
         </property>
     </concept>
     <concept>
@@ -78,15 +78,15 @@
         <display value="TO5"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="001078"/>
+            <valueCode value="001078"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="001"/>
+            <valueCode value="001"/>
         </property>
     </concept>
     <concept>
@@ -94,15 +94,15 @@
         <display value="VC"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="002158"/>
+            <valueCode value="002158"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="002"/>
+            <valueCode value="002"/>
         </property>
     </concept>
     <concept>
@@ -110,15 +110,15 @@
         <display value="BI"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="096047"/>
+            <valueCode value="096047"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="096"/>
+            <valueCode value="096"/>
         </property>
     </concept>
     <concept>
@@ -126,15 +126,15 @@
         <display value="NO"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="003106"/>
+            <valueCode value="003106"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="003"/>
+            <valueCode value="003"/>
         </property>
     </concept>
     <concept>
@@ -142,15 +142,15 @@
         <display value="VCO"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value = "103050"/>
+            <valueCode value = "103050"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value = "103"/>
+            <valueCode value = "103"/>
         </property>
     </concept>
     <concept>
@@ -158,15 +158,15 @@
         <display value="CN1"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="004078"/>
+            <valueCode value="004078"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="004"/>
+            <valueCode value="004"/>
         </property>
     </concept>
     <concept>
@@ -174,15 +174,15 @@
         <display value="CN2"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="004003"/>
+            <valueCode value="004003"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="004"/>
+            <valueCode value="004"/>
         </property>
     </concept>
     <concept>
@@ -190,15 +190,15 @@
         <display value="AT"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="005005"/>
+            <valueCode value="005005"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="005"/>
+            <valueCode value="005"/>
         </property>
     </concept>
     <concept>
@@ -206,15 +206,15 @@
         <display value="AL"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="006003"/>
+            <valueCode value="006003"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="006"/>
+            <valueCode value="006"/>
         </property>
     </concept>
     <concept>
@@ -222,15 +222,15 @@
         <display value="ASL CITTA' DI TORINO"/>
         <property>
             <code value="regione"/>
-            <valueString value="010"/>
+            <valueCode value="010"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="001272"/>
+            <valueCode value="001272"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="001"/>
+            <valueCode value="001"/>
         </property>
     </concept>
     <concept>
@@ -238,15 +238,15 @@
         <display value="AZIENDA U.S.L. VALLE D'AOSTA"/>
         <property>
             <code value="regione"/>
-            <valueString value="020"/>
+            <valueCode value="020"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="007003"/>
+            <valueCode value="007003"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="007"/>
+            <valueCode value="007"/>
         </property>
     </concept>
     <concept>
@@ -254,15 +254,15 @@
         <display value="ATS DELLA CITTA' METROPOLITANA DI MILANO"/>
         <property>
             <code value="regione"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="015146"/>
+            <valueCode value="015146"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="015"/>
+            <valueCode value="015"/>
         </property>
     </concept>
     <concept>
@@ -270,15 +270,15 @@
         <display value="ATS DELL'INSUBRIA"/>
         <property>
             <code value="regione"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="012133"/>
+            <valueCode value="012133"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="012"/>
+            <valueCode value="012"/>
         </property>
     </concept>
     <concept>
@@ -286,15 +286,15 @@
         <display value="ATS DELLA MONTAGNA"/>
         <property>
             <code value="regione"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="014061"/>
+            <valueCode value="014061"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="014"/>
+            <valueCode value="014"/>
         </property>
     </concept>
     <concept>
@@ -302,15 +302,15 @@
         <display value="ATS DELLA BRIANZA"/>
         <property>
             <code value="regione"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="015149"/>
+            <valueCode value="108033"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value = "108"/>
+            <valueCode value = "108"/>
         </property>
     </concept>
     <concept>
@@ -318,15 +318,15 @@
         <display value="ATS DI BERGAMO"/>
         <property>
             <code value="regione"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="016024"/>
+            <valueCode value="016024"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="016"/>
+            <valueCode value="016"/>
         </property>
     </concept>
     <concept>
@@ -334,15 +334,15 @@
         <display value="ATS DI BRESCIA"/>
         <property>
             <code value="regione"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="017029"/>
+            <valueCode value="017029"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="017"/>
+            <valueCode value="017"/>
         </property>
     </concept>
     <concept>
@@ -350,15 +350,15 @@
         <display value="ATS DELLA VAL PADANA"/>
         <property>
             <code value="regione"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="020030"/>
+            <valueCode value="020030"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="020"/>
+            <valueCode value="020"/>
         </property>
     </concept>
     <concept>
@@ -366,47 +366,47 @@
         <display value="ATS DI PAVIA"/>
         <property>
             <code value="regione"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="018110"/>
+            <valueCode value="018110"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="018"/>
+            <valueCode value="018"/>
         </property>
     </concept>
     <concept>
         <code value="041201"/>
-        <display value="AZIENDA SANITARIA DELLA P.A. DI BOLZANO"/>
+        <display value="AZIENDA SANITARIA DELL'ALTO ADIGE"/>
         <property>
             <code value="regione"/>
-            <valueString value="041"/>
+            <valueCode value="041"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="021008"/>
+            <valueCode value="021008"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="021"/>
+            <valueCode value="021"/>
         </property>
     </concept>
     <concept>
         <code value="042101"/>
-        <display value="TRENTO"/>
+        <display value="AZ. SANIT. UNIVERS. INTEGR. DEL TRENTINO"/>
         <property>
             <code value="regione"/>
-            <valueString value="042"/>
+            <valueCode value="042"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="022205"/>
+            <valueCode value="022205"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="022"/>
+            <valueCode value="022"/>
         </property>
     </concept>
     <concept>
@@ -414,15 +414,15 @@
         <display value="AZIENDA ULSS N. 1 DOLOMITI"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="025006"/>
+            <valueCode value="025006"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="025"/>
+            <valueCode value="025"/>
         </property>
     </concept>
     <concept>
@@ -430,15 +430,15 @@
         <display value="AZIENDA ULSS N. 2 MARCA TREVIGIANA"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="026086"/>
+            <valueCode value="026086"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="026"/>
+            <valueCode value="026"/>
         </property>
     </concept>
     <concept>
@@ -446,15 +446,15 @@
         <display value="AZIENDA ULSS N. 3 SERENISSIMA"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="027042"/>
+            <valueCode value="027042"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="027"/>
+            <valueCode value="027"/>
         </property>
     </concept>
     <concept>
@@ -462,15 +462,15 @@
         <display value="AZIENDA ULSS N. 4 VENETO ORIENTALE"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="027033"/>
+            <valueCode value="027033"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="027"/>
+            <valueCode value="027"/>
         </property>
     </concept>
     <concept>
@@ -478,15 +478,15 @@
         <display value="AZIENDA ULSS N. 5 POLESANA"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="029041"/>
+            <valueCode value="029041"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="029"/>
+            <valueCode value="029"/>
         </property>
     </concept>
     <concept>
@@ -494,15 +494,15 @@
         <display value="AZIENDA ULSS N. 6 EUGANEA"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="028060"/>
+            <valueCode value="028060"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="028"/>
+            <valueCode value="028"/>
         </property>
     </concept>
     <concept>
@@ -510,15 +510,15 @@
         <display value="AZIENDA ULSS N. 7 PEDEMONTANA"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="024012"/>
+            <valueCode value="024012"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="024"/>
+            <valueCode value="024"/>
         </property>
     </concept>
     <concept>
@@ -526,15 +526,15 @@
         <display value="AZIENDA ULSS N. 8 BERICA"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="024116"/>
+            <valueCode value="024116"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="024"/>
+            <valueCode value="024"/>
         </property>
     </concept>
     <concept>
@@ -542,15 +542,15 @@
         <display value="AZIENDA ULSS N. 9 SCALIGERA"/>
         <property>
             <code value="regione"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="023091"/>
+            <valueCode value="023091"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="023"/>
+            <valueCode value="023"/>
         </property>
     </concept>
     <concept>
@@ -558,15 +558,15 @@
         <display value="AS FRIULI OCCIDENTALE"/>
         <property>
             <code value="regione"/>
-            <valueString value="060"/>
+            <valueCode value="060"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="093033"/>
+            <valueCode value="093033"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="093"/>
+            <valueCode value="093"/>
         </property>
     </concept>
     <concept>
@@ -574,15 +574,15 @@
         <display value="ASU FRIULI CENTRALE"/>
         <property>
             <code value="regione"/>
-            <valueString value="060"/>
+            <valueCode value="060"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="030129"/>
+            <valueCode value="030129"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="030"/>
+            <valueCode value="030"/>
         </property>
     </concept>
     <concept>
@@ -590,95 +590,31 @@
         <display value="ASU GIULIANO ISONTINA"/>
         <property>
             <code value="regione"/>
-            <valueString value="060"/>
+            <valueCode value="060"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="032006"/>
+            <valueCode value="032006"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="032"/>
+            <valueCode value="032"/>
         </property>
     </concept>
     <concept>
-        <code value="070101"/>
-        <display value="IMPERIESE"/>
+        <code value="070201"/>
+        <display value="ATSL"/>
         <property>
             <code value="regione"/>
-            <valueString value="070"/>
+            <valueCode value="070"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="008055"/>
+            <valueCode value="010025"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="008"/>
-        </property>
-    </concept>
-    <concept>
-        <code value="070102"/>
-        <display value="SAVONESE"/>
-        <property>
-            <code value="regione"/>
-            <valueString value="070"/>
-        </property>
-        <property>
-            <code value="comune"/>
-            <valueString value="009056"/>
-        </property>
-        <property>
-            <code value="provincia"/>
-            <valueString value="009"/>
-        </property>
-    </concept>
-    <concept>
-        <code value="070103"/>
-        <display value="GENOVESE"/>
-        <property>
-            <code value="regione"/>
-            <valueString value="070"/>
-        </property>
-        <property>
-            <code value="comune"/>
-            <valueString value="010025"/>
-        </property>
-        <property>
-            <code value="provincia"/>
-            <valueString value="010"/>
-        </property>
-    </concept>
-    <concept>
-        <code value="070104"/>
-        <display value="CHIAVARESE"/>
-        <property>
-            <code value="regione"/>
-            <valueString value="070"/>
-        </property>
-        <property>
-            <code value="comune"/>
-            <valueString value="010015"/>
-        </property>
-        <property>
-            <code value="provincia"/>
-            <valueString value="010"/>
-        </property>
-    </concept>
-    <concept>
-        <code value="070105"/>
-        <display value="SPEZZINO"/>
-        <property>
-            <code value="regione"/>
-            <valueString value="070"/>
-        </property>
-        <property>
-            <code value="comune"/>
-            <valueString value="011015"/>
-        </property>
-        <property>
-            <code value="provincia"/>
-            <valueString value="011"/>
+            <valueCode value="010"/>
         </property>
     </concept>
     <concept>
@@ -686,15 +622,15 @@
         <display value="AZIENDA USL PIACENZA"/>
         <property>
             <code value="regione"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="033032"/>
+            <valueCode value="033032"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="033"/>
+            <valueCode value="033"/>
         </property>
     </concept>
     <concept>
@@ -702,15 +638,15 @@
         <display value="AZIENDA USL PARMA"/>
         <property>
             <code value="regione"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="034027"/>
+            <valueCode value="034027"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="034"/>
+            <valueCode value="034"/>
         </property>
     </concept>
     <concept>
@@ -718,15 +654,15 @@
         <display value="AZIENDA USL REGGIO EMILIA"/>
         <property>
             <code value="regione"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="035033"/>
+            <valueCode value="035033"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="035"/>
+            <valueCode value="035"/>
         </property>
     </concept>
     <concept>
@@ -734,15 +670,15 @@
         <display value="AZIENDA USL MODENA"/>
         <property>
             <code value="regione"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="036023"/>
+            <valueCode value="036023"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="036"/>
+            <valueCode value="036"/>
         </property>
     </concept>
     <concept>
@@ -750,15 +686,15 @@
         <display value="AZIENDA USL BOLOGNA"/>
         <property>
             <code value="regione"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="037006"/>
+            <valueCode value="037006"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="037"/>
+            <valueCode value="037"/>
         </property>
     </concept>
     <concept>
@@ -766,15 +702,15 @@
         <display value="AZIENDA USL IMOLA"/>
         <property>
             <code value="regione"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="037032"/>
+            <valueCode value="037032"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="037"/>
+            <valueCode value="037"/>
         </property>
     </concept>
     <concept>
@@ -782,15 +718,15 @@
         <display value="AZIENDA USL FERRARA"/>
         <property>
             <code value="regione"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="038008"/>
+            <valueCode value="038008"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="038"/>
+            <valueCode value="038"/>
         </property>
     </concept>
     <concept>
@@ -798,15 +734,15 @@
         <display value="AZIENDA USL DELLA ROMAGNA"/>
         <property>
             <code value="regione"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="039014"/>
+            <valueCode value="039014"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="039"/>
+            <valueCode value="039"/>
         </property>
     </concept>
     <concept>
@@ -814,15 +750,15 @@
         <display value="AZIENDA USL TOSCANA CENTRO"/>
         <property>
             <code value="regione"/>
-            <valueString value="090"/>
+            <valueCode value="090"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="048017"/>
+            <valueCode value="048017"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="048"/>
+            <valueCode value="048"/>
         </property>
     </concept>
     <concept>
@@ -830,15 +766,15 @@
         <display value="AZIENDA USL TOSCANA NORD-OVEST"/>
         <property>
             <code value="regione"/>
-            <valueString value="090"/>
+            <valueCode value="090"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="050026"/>
+            <valueCode value="050026"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="050"/>
+            <valueCode value="050"/>
         </property>
     </concept>
     <concept>
@@ -846,15 +782,15 @@
         <display value="AZIENDA USL TOSCANA SUD-EST"/>
         <property>
             <code value="regione"/>
-            <valueString value="090"/>
+            <valueCode value="090"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="051002"/>
+            <valueCode value="051002"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="051"/>
+            <valueCode value="051"/>
         </property>
     </concept>
     <concept>
@@ -862,15 +798,15 @@
         <display value="AUSL UMBRIA N. 1"/>
         <property>
             <code value="regione"/>
-            <valueString value="100"/>
+            <valueCode value="100"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="054039"/>
+            <valueCode value="054039"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="054"/>
+            <valueCode value="054"/>
         </property>
     </concept>
     <concept>
@@ -878,15 +814,15 @@
         <display value="AUSL UMBRIA N. 2"/>
         <property>
             <code value="regione"/>
-            <valueString value="100"/>
+            <valueCode value="100"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="055032"/>
+            <valueCode value="055032"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="055"/>
+            <valueCode value="055"/>
         </property>
     </concept>
     <concept>
@@ -894,15 +830,15 @@
         <display value="AST1 DI PESARO E URBINO"/>
         <property>
             <code value="regione"/>
-            <valueString value="110"/>
+            <valueCode value="110"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="041044"/>
+            <valueCode value="041044"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="041"/>
+            <valueCode value="041"/>
         </property>
     </concept>
     <concept>
@@ -910,15 +846,15 @@
         <display value="AST2 DI ANCONA"/>
         <property>
             <code value="regione"/>
-            <valueString value="110"/>
+            <valueCode value="110"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="042002"/>
+            <valueCode value="042002"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="042"/>
+            <valueCode value="042"/>
         </property>
     </concept>
     <concept>
@@ -926,15 +862,15 @@
         <display value="AST3 DI MACERATA"/>
         <property>
             <code value="regione"/>
-            <valueString value="110"/>
+            <valueCode value="110"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="043023"/>
+            <valueCode value="043023"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="043"/>
+            <valueCode value="043"/>
         </property>
     </concept>
     <concept>
@@ -942,15 +878,15 @@
         <display value="AST4 DI FERMO"/>
         <property>
             <code value="regione"/>
-            <valueString value="110"/>
+            <valueCode value="110"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="044019"/>
+            <valueCode value="109006"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value = "109"/>
+            <valueCode value = "109"/>
         </property>
     </concept>
     <concept>
@@ -958,15 +894,15 @@
         <display value="AST5 DI ASCOLI PICENO"/>
         <property>
             <code value="regione"/>
-            <valueString value="110"/>
+            <valueCode value="110"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="044007"/>
+            <valueCode value="044007"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="044"/>
+            <valueCode value="044"/>
         </property>
     </concept>
     <concept>
@@ -974,15 +910,15 @@
         <display value="VITERBO"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="056059"/>
+            <valueCode value="056059"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="056"/>
+            <valueCode value="056"/>
         </property>
     </concept>
     <concept>
@@ -990,15 +926,15 @@
         <display value="RIETI"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="057059"/>
+            <valueCode value="057059"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="057"/>
+            <valueCode value="057"/>
         </property>
     </concept>
     <concept>
@@ -1006,15 +942,15 @@
         <display value="LATINA"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="059011"/>
+            <valueCode value="059011"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="059"/>
+            <valueCode value="059"/>
         </property>
     </concept>
     <concept>
@@ -1022,15 +958,15 @@
         <display value="FROSINONE"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="060038"/>
+            <valueCode value="060038"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="060"/>
+            <valueCode value="060"/>
         </property>
     </concept>
     <concept>
@@ -1038,15 +974,15 @@
         <display value="ROMA 1"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="058091"/>
+            <valueCode value="058091"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="058"/>
+            <valueCode value="058"/>
         </property>
     </concept>
     <concept>
@@ -1054,15 +990,15 @@
         <display value="ROMA 2"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="058091"/>
+            <valueCode value="058091"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="058"/>
+            <valueCode value="058"/>
         </property>
     </concept>
     <concept>
@@ -1070,15 +1006,15 @@
         <display value="ROMA 3"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="058091"/>
+            <valueCode value="058091"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="058"/>
+            <valueCode value="058"/>
         </property>
     </concept>
     <concept>
@@ -1086,15 +1022,15 @@
         <display value="ROMA 4"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="058032"/>
+            <valueCode value="058032"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="058"/>
+            <valueCode value="058"/>
         </property>
     </concept>
     <concept>
@@ -1102,15 +1038,15 @@
         <display value="ROMA 5"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="058104"/>
+            <valueCode value="058104"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="058"/>
+            <valueCode value="058"/>
         </property>
     </concept>
     <concept>
@@ -1118,79 +1054,79 @@
         <display value="ROMA 6"/>
         <property>
             <code value="regione"/>
-            <valueString value="120"/>
+            <valueCode value="120"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="058003"/>
+            <valueCode value="058003"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="058"/>
+            <valueCode value="058"/>
         </property>
     </concept>
     <concept>
         <code value="130201"/>
-        <display value="AVEZZANO-SULMONA-L'AQUILA"/>
+        <display value="ASL AVEZZANO-SULMONA-L'AQUILA"/>
         <property>
             <code value="regione"/>
-            <valueString value="130"/>
+            <valueCode value="130"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="066049"/>
+            <valueCode value="066049"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="066"/>
+            <valueCode value="066"/>
         </property>
     </concept>
     <concept>
         <code value="130202"/>
-        <display value="LANCIANO-VASTO-CHIETI"/>
+        <display value="ASL LANCIANO-VASTO-CHIETI"/>
         <property>
             <code value="regione"/>
-            <valueString value="130"/>
+            <valueCode value="130"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="069022"/>
+            <valueCode value="069022"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="069"/>
+            <valueCode value="069"/>
         </property>
     </concept>
     <concept>
         <code value="130203"/>
-        <display value="PESCARA"/>
+        <display value="ASL PESCARA"/>
         <property>
             <code value="regione"/>
-            <valueString value="130"/>
+            <valueCode value="130"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="068028"/>
+            <valueCode value="068028"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="068"/>
+            <valueCode value="068"/>
         </property>
     </concept>
     <concept>
         <code value="130204"/>
-        <display value="TERAMO"/>
+        <display value="ASL TERAMO"/>
         <property>
             <code value="regione"/>
-            <valueString value="130"/>
+            <valueCode value="130"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="067041"/>
+            <valueCode value="067041"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="067"/>
+            <valueCode value="067"/>
         </property>
     </concept>
     <concept>
@@ -1198,15 +1134,15 @@
         <display value="ASREM"/>
         <property>
             <code value="regione"/>
-            <valueString value="140"/>
+            <valueCode value="140"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="070006"/>
+            <valueCode value="070006"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="070"/>
+            <valueCode value="070"/>
         </property>
     </concept>
     <concept>
@@ -1214,15 +1150,15 @@
         <display value="A.S.L. AVELLINO"/>
         <property>
             <code value="regione"/>
-            <valueString value="150"/>
+            <valueCode value="150"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="064008"/>
+            <valueCode value="064008"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="064"/>
+            <valueCode value="064"/>
         </property>
     </concept>
     <concept>
@@ -1230,15 +1166,15 @@
         <display value="A.S.L. BENEVENTO"/>
         <property>
             <code value="regione"/>
-            <valueString value="150"/>
+            <valueCode value="150"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="062008"/>
+            <valueCode value="062008"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="062"/>
+            <valueCode value="062"/>
         </property>
     </concept>
     <concept>
@@ -1246,15 +1182,15 @@
         <display value="A.S.L. CASERTA"/>
         <property>
             <code value="regione"/>
-            <valueString value="150"/>
+            <valueCode value="150"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="061022"/>
+            <valueCode value="061022"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="061"/>
+            <valueCode value="061"/>
         </property>
     </concept>
     <concept>
@@ -1262,15 +1198,15 @@
         <display value="A.S.L. NAPOLI 1 CENTRO"/>
         <property>
             <code value="regione"/>
-            <valueString value="150"/>
+            <valueCode value="150"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="063049"/>
+            <valueCode value="063049"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="063"/>
+            <valueCode value="063"/>
         </property>
     </concept>
     <concept>
@@ -1278,15 +1214,15 @@
         <display value="A.S.L. NAPOLI 2 NORD"/>
         <property>
             <code value="regione"/>
-            <valueString value="150"/>
+            <valueCode value="150"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="063032"/>
+            <valueCode value="063032"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="063"/>
+            <valueCode value="063"/>
         </property>
     </concept>
     <concept>
@@ -1294,15 +1230,15 @@
         <display value="A.S.L. NAPOLI 3 SUD"/>
         <property>
             <code value="regione"/>
-            <valueString value="150"/>
+            <valueCode value="150"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="063084"/>
+            <valueCode value="063084"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="063"/>
+            <valueCode value="063"/>
         </property>
     </concept>
     <concept>
@@ -1310,15 +1246,15 @@
         <display value="A.S.L. SALERNO"/>
         <property>
             <code value="regione"/>
-            <valueString value="150"/>
+            <valueCode value="150"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="065116"/>
+            <valueCode value="065116"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="065"/>
+            <valueCode value="065"/>
         </property>
     </concept>
     <concept>
@@ -1326,15 +1262,15 @@
         <display value="ASL BR"/>
         <property>
             <code value="regione"/>
-            <valueString value="160"/>
+            <valueCode value="160"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="074001"/>
+            <valueCode value="074001"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="074"/>
+            <valueCode value="074"/>
         </property>
     </concept>
     <concept>
@@ -1342,15 +1278,15 @@
         <display value="ASL TA"/>
         <property>
             <code value="regione"/>
-            <valueString value="160"/>
+            <valueCode value="160"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="073027"/>
+            <valueCode value="073027"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="073"/>
+            <valueCode value="073"/>
         </property>
     </concept>
     <concept>
@@ -1358,15 +1294,15 @@
         <display value="ASL BT"/>
         <property>
             <code value="regione"/>
-            <valueString value="160"/>
+            <valueCode value="160"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="072005"/>
+            <valueCode value="110001"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value = "110"/>
+            <valueCode value = "110"/>
         </property>
     </concept>
     <concept>
@@ -1374,15 +1310,15 @@
         <display value="ASL BA"/>
         <property>
             <code value="regione"/>
-            <valueString value="160"/>
+            <valueCode value="160"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="072006"/>
+            <valueCode value="072006"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="072"/>
+            <valueCode value="072"/>
         </property>
     </concept>
     <concept>
@@ -1390,15 +1326,15 @@
         <display value="ASL FG"/>
         <property>
             <code value="regione"/>
-            <valueString value="160"/>
+            <valueCode value="160"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="071024"/>
+            <valueCode value="071024"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="071"/>
+            <valueCode value="071"/>
         </property>
     </concept>
     <concept>
@@ -1406,15 +1342,15 @@
         <display value="ASL LE"/>
         <property>
             <code value="regione"/>
-            <valueString value="160"/>
+            <valueCode value="160"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="075035"/>
+            <valueCode value="075035"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="075"/>
+            <valueCode value="075"/>
         </property>
     </concept>
     <concept>
@@ -1422,15 +1358,15 @@
         <display value="AZIENDA SANITARIA LOCALE DI POTENZA ASP"/>
         <property>
             <code value="regione"/>
-            <valueString value="170"/>
+            <valueCode value="170"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="076063"/>
+            <valueCode value="076063"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="076"/>
+            <valueCode value="076"/>
         </property>
     </concept>
     <concept>
@@ -1438,15 +1374,15 @@
         <display value="AZIENDA SANITARIA LOCALE DI MATERA  ASM"/>
         <property>
             <code value="regione"/>
-            <valueString value="170"/>
+            <valueCode value="170"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="077014"/>
+            <valueCode value="077014"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="077"/>
+            <valueCode value="077"/>
         </property>
     </concept>
     <concept>
@@ -1454,15 +1390,15 @@
         <display value="A.S.P. COSENZA"/>
         <property>
             <code value="regione"/>
-            <valueString value="180"/>
+            <valueCode value="180"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="078045"/>
+            <valueCode value="078045"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="078"/>
+            <valueCode value="078"/>
         </property>
     </concept>
     <concept>
@@ -1470,15 +1406,15 @@
         <display value="A.S.P. CROTONE"/>
         <property>
             <code value="regione"/>
-            <valueString value="180"/>
+            <valueCode value="180"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value = "101010"/>
+            <valueCode value = "101010"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value = "101"/>
+            <valueCode value = "101"/>
         </property>
     </concept>
     <concept>
@@ -1486,15 +1422,15 @@
         <display value="A.S.P. CATANZARO"/>
         <property>
             <code value="regione"/>
-            <valueString value="180"/>
+            <valueCode value="180"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="079023"/>
+            <valueCode value="079023"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="079"/>
+            <valueCode value="079"/>
         </property>
     </concept>
     <concept>
@@ -1502,15 +1438,15 @@
         <display value="A.S.P. VIBO VALENTIA"/>
         <property>
             <code value="regione"/>
-            <valueString value="180"/>
+            <valueCode value="180"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value = "102047"/>
+            <valueCode value = "102047"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value = "102"/>
+            <valueCode value = "102"/>
         </property>
     </concept>
     <concept>
@@ -1518,15 +1454,15 @@
         <display value="A.S.P. REGGIO CALABRIA"/>
         <property>
             <code value="regione"/>
-            <valueString value="180"/>
+            <valueCode value="180"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="080063"/>
+            <valueCode value="080063"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="080"/>
+            <valueCode value="080"/>
         </property>
     </concept>
     <concept>
@@ -1534,15 +1470,15 @@
         <display value="ASP AGRIGENTO"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="084001"/>
+            <valueCode value="084001"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="084"/>
+            <valueCode value="084"/>
         </property>
     </concept>
     <concept>
@@ -1550,15 +1486,15 @@
         <display value="ASP CALTANISSETTA"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="085004"/>
+            <valueCode value="085004"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="085"/>
+            <valueCode value="085"/>
         </property>
     </concept>
     <concept>
@@ -1566,15 +1502,15 @@
         <display value="ASP CATANIA"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="087015"/>
+            <valueCode value="087015"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="087"/>
+            <valueCode value="087"/>
         </property>
     </concept>
     <concept>
@@ -1582,15 +1518,15 @@
         <display value="ASP ENNA"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="086009"/>
+            <valueCode value="086009"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="086"/>
+            <valueCode value="086"/>
         </property>
     </concept>
     <concept>
@@ -1598,15 +1534,15 @@
         <display value="ASP MESSINA"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="083048"/>
+            <valueCode value="083048"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="083"/>
+            <valueCode value="083"/>
         </property>
     </concept>
     <concept>
@@ -1614,15 +1550,15 @@
         <display value="ASP PALERMO"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="082053"/>
+            <valueCode value="082053"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="082"/>
+            <valueCode value="082"/>
         </property>
     </concept>
     <concept>
@@ -1630,15 +1566,15 @@
         <display value="ASP RAGUSA"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="088009"/>
+            <valueCode value="088009"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="088"/>
+            <valueCode value="088"/>
         </property>
     </concept>
     <concept>
@@ -1646,15 +1582,15 @@
         <display value="ASP SIRACUSA"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="089017"/>
+            <valueCode value="089017"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="089"/>
+            <valueCode value="089"/>
         </property>
     </concept>
     <concept>
@@ -1662,15 +1598,15 @@
         <display value="ASP DI TRAPANI"/>
         <property>
             <code value="regione"/>
-            <valueString value="190"/>
+            <valueCode value="190"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="081021"/>
+            <valueCode value="081021"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="081"/>
+            <valueCode value="081"/>
         </property>
     </concept>
     <concept>
@@ -1678,15 +1614,15 @@
         <display value="ASL N. 1 DI SASSARI"/>
         <property>
             <code value="regione"/>
-            <valueString value="200"/>
+            <valueCode value="200"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="090064"/>
+            <valueCode value="112050"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="090"/>
+            <valueCode value="112"/>
         </property>
     </concept>
     <concept>
@@ -1694,15 +1630,15 @@
         <display value="ASL N. 2 DELLA GALLURA"/>
         <property>
             <code value="regione"/>
-            <valueString value="200"/>
+            <valueCode value="200"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="090047"/>
+            <valueCode value="113017"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="090"/>
+            <valueCode value="113"/>
         </property>
     </concept>
     <concept>
@@ -1710,15 +1646,15 @@
         <display value="ASL N. 3 DI NUORO"/>
         <property>
             <code value="regione"/>
-            <valueString value="200"/>
+            <valueCode value="200"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="091051"/>
+            <valueCode value="114027"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="091"/>
+            <valueCode value="114"/>
         </property>
     </concept>
     <concept>
@@ -1726,15 +1662,15 @@
         <display value="ASL N. 4 DELL'OGLIASTRA"/>
         <property>
             <code value="regione"/>
-            <valueString value="200"/>
+            <valueCode value="200"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="091037"/>
+            <valueCode value="116010"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="091"/>
+            <valueCode value="116"/>
         </property>
     </concept>
     <concept>
@@ -1742,15 +1678,15 @@
         <display value="ASL N. 5 DI ORISTANO"/>
         <property>
             <code value="regione"/>
-            <valueString value="200"/>
+            <valueCode value="200"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="095038"/>
+            <valueCode value="115045"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="095"/>
+            <valueCode value="115"/>
         </property>
     </concept>
     <concept>
@@ -1758,15 +1694,15 @@
         <display value="ASL N. 6 DEL MEDIO CAMPIDANO"/>
         <property>
             <code value="regione"/>
-            <valueString value="200"/>
+            <valueCode value="200"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="092057"/>
+            <valueCode value="117015"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="111"/>
+            <valueCode value="117"/>
         </property>
     </concept>
     <concept>
@@ -1774,31 +1710,31 @@
         <display value="ASL N. 7 DEL SULCIS"/>
         <property>
             <code value="regione"/>
-            <valueString value="200"/>
+            <valueCode value="200"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="092012"/>
+            <valueCode value="119003"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="111"/>
+            <valueCode value="119"/>
         </property>
-    </concept>  
+    </concept>
     <concept>          
         <code value="200308"/>
         <display value="ASL N. 8 DI CAGLIARI"/>
         <property>
             <code value="regione"/>
-            <valueString value="200"/>
+            <valueCode value="200"/>
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="092009"/>
+            <valueCode value="118006"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="092"/>
+            <valueCode value="118"/>
         </property>
     </concept>    
 </CodeSystem>
