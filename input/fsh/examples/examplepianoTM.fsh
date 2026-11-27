@@ -335,160 +335,6 @@ Usage: #example
 * type = $sct#448703006 "Pulse oximeter"
 
 
-// ======================================================
-// OBSERVATION DEFINITION — profilo: ObservationDefinitionPianoTM
-// ======================================================
-
-// -- Peso corporeo --
-Instance: ObsDef-Peso
-InstanceOf: ObservationDefinitionPianoTM
-Description: "Esempio di ObservationDefinitionPianoTM per il peso corporeo"
-Usage: #example
-* id = "obsdef-peso"
-// * category[0].coding[0].system = $catTM
-* category[0].coding[0].code = #intermediato
-* category[0].coding[0].display = "Intermediato"
-* code = $loinc#29463-7 "Body weight"
-* method.text = "Bilancia connessa domestica"
-* qualifiedInterval[0].condition = "Attenzione se aumento > 2 kg in 3 giorni rispetto al baseline."
-
-// -- Pressione arteriosa sistolica --
-Instance: ObsDef-PAS
-InstanceOf: ObservationDefinitionPianoTM
-Description: "Esempio di ObservationDefinitionPianoTM per la pressione arteriosa sistolica"
-Usage: #example
-* id = "obsdef-pas"
-// * category[0].coding[0].system = $catTM
-* category[0].coding[0].code = #intermediato
-* category[0].coding[0].display = "Intermediato"
-* code = $loinc#8480-6 "Systolic blood pressure"
-* method.text = "Sfigmomanometro automatico (bracciale)"
-* qualifiedInterval[0].range.low.value = 90
-* qualifiedInterval[0].range.low.unit = "mmHg"
-* qualifiedInterval[0].range.high.value = 160
-* qualifiedInterval[0].range.high.unit = "mmHg"
-* qualifiedInterval[0].condition = "Soglie operative per TM Tipo I."
-
-// -- Pressione arteriosa diastolica --
-Instance: ObsDef-PAD
-InstanceOf: ObservationDefinitionPianoTM
-Description: "Esempio di ObservationDefinitionPianoTM per la pressione arteriosa diastolica"
-Usage: #example
-* id = "obsdef-pad"
-// * category[0].coding[0].system = $catTM
-* category[0].coding[0].code = #intermediato
-* category[0].coding[0].display = "Intermediato"
-* code = $loinc#8462-4 "Diastolic blood pressure"
-* method.text = "Sfigmomanometro automatico (bracciale)"
-* qualifiedInterval[0].range.low.value = 50
-* qualifiedInterval[0].range.low.unit = "mmHg"
-* qualifiedInterval[0].range.high.value = 100
-* qualifiedInterval[0].range.high.unit = "mmHg"
-* qualifiedInterval[0].condition = "Soglie operative per TM Tipo I."
-
-// -- Frequenza cardiaca --
-Instance: ObsDef-FC
-InstanceOf: ObservationDefinitionPianoTM
-Description: "Esempio di ObservationDefinitionPianoTM per la frequenza cardiaca"
-Usage: #example
-* id = "obsdef-fc"
-// * category[0].coding[0].system = $catTM
-* category[0].coding[0].code = #intermediato
-* category[0].coding[0].display = "Intermediato"
-* code = $loinc#8867-4 "Heart rate"
-* method.text = "Derivata da sfigmomanometro automatico"
-* qualifiedInterval[0].range.low.value = 50
-* qualifiedInterval[0].range.low.unit = "beats/min"
-* qualifiedInterval[0].range.high.value = 110
-* qualifiedInterval[0].range.high.unit = "beats/min"
-* qualifiedInterval[0].condition = "Soglie operative per TM Tipo I."
-
-// -- Saturazione periferica di O2 (SpO2) --
-Instance: ObsDef-SpO2
-InstanceOf: ObservationDefinitionPianoTM
-Description: "Esempio di ObservationDefinitionPianoTM per la SpO2"
-Usage: #example
-* id = "obsdef-spo2"
-// * category[0].coding[0].system = $catTM
-* category[0].coding[0].code = #intermediato
-* category[0].coding[0].display = "Intermediato"
-* code = $loinc#59408-5 "Oxygen saturation in Arterial blood by Pulse oximetry"
-* method.text = "Pulsossimetro da dito"
-* qualifiedInterval[0].range.low.value = 92
-* qualifiedInterval[0].range.low.unit = "%"
-* qualifiedInterval[0].range.high.value = 100
-* qualifiedInterval[0].range.high.unit = "%"
-* qualifiedInterval[0].condition = "Valori < 92% da verificare secondo protocollo."
-
-// ======================================================
-// ACTIVITY DEFINITION — profilo: ActivityDefinitionPianoTM
-// ======================================================
-
-// --- Rilevazione peso quotidiana ---
-Instance: AD-PesoQuotidiano
-InstanceOf: ActivityDefinitionPianoTM
-Description: "Esempio di ActivityDefinitionPianoTM per la rilevazione quotidiana del peso."
-Usage: #example
-* name = "PesoQuotidiano"
-* id = "ad-peso-quotidiano"
-* url = "http://example.org/fhir/ActivityDefinition/ad-peso-quotidiano"
-* title = "Rilevazione peso quotidiana"
-* description = "Misurazione del peso corporeo al mattino, a digiuno, con bilancia connessa."
-* status = #active
-* extension[NumberOfActivitiesPerCycle].valuePositiveInt = 5
-// timing[x] = Timing
-* timingTiming.repeat.frequency = 1
-* timingTiming.repeat.period = 1
-* timingTiming.repeat.periodUnit = #d
-* timingTiming.repeat.timeOfDay[0] = "08:00:00"
-// codice della prestazione pianificata (es. SNOMED o locale)
-* code = $sct#27113001 "Body weight"
-// elenco dei parametri richiesti dall'attività
-* observationRequirement[0] = Reference(ObsDef-Peso)
-
-// --- Pressione arteriosa + Frequenza cardiaca quotidiane ---
-Instance: AD-PAFC-Quotidiane
-InstanceOf: ActivityDefinitionPianoTM
-Description: "Esempio di ActivityDefinitionPianoTM per la rilevazione quotidiana di pressione arteriosa e frequenza cardiaca."
-Usage: #example
-* status = #active
-* id = "ad-pafc-quotidiane"
-* name = "PAFCQuotidiane"
-* url = "http://example.org/fhir/ActivityDefinition/ad-pafc-quotidiane"
-* title = "Pressione arteriosa e frequenza cardiaca quotidiane"
-* description = "Misurazione PA (sistolica e diastolica) e FC con sfigmomanometro automatico."
-* timingTiming.repeat.frequency = 1
-* timingTiming.repeat.period = 1
-* timingTiming.repeat.periodUnit = #d
-* timingTiming.repeat.timeOfDay[0] = "08:30:00"
-// codice dell'attività (SNOMED generico su misurazione PA/FC)
-* code = $sct#75367002 "Blood pressure"
-// observationRequirement multipli
-* observationRequirement[0] = Reference(ObsDef-PAS)
-* observationRequirement[1] = Reference(ObsDef-PAD)
-* observationRequirement[2] = Reference(ObsDef-FC)
-
-// --- SpO2 quotidiana ---
-Instance: AD-SpO2-Quotidiana
-InstanceOf: ActivityDefinitionPianoTM
-Description: "Esempio di ActivityDefinitionPianoTM per la rilevazione quotidiana della SpO2."
-Usage: #example
-* status = #active
-* id = "ad-spo2-quotidiana"
-* url = "http://example.org/fhir/ActivityDefinition/ad-spo2-quotidiana"
-* name = "SpO2Quotidiana"
-* title = "Saturazione periferica di ossigeno quotidiana"
-* description = "Misurazione SpO₂ a riposo con pulsossimetro da dito."
-* timingTiming.repeat.frequency = 1
-* timingTiming.repeat.period = 1
-* timingTiming.repeat.periodUnit = #d
-* timingTiming.repeat.timeOfDay[0] = "08:45:00"
-// codice dell'attività
-* code = $sct#448703006 "Pulse oximeter"
-// observationRequirement
-* observationRequirement[0] = Reference(ObsDef-SpO2)
-
-
 Instance: ObsDiagnosiTM
 InstanceOf: ObservationPianoTelemonitoraggio
 Description: "Esempio di ObservationPianoTelemonitoraggio relativa ad una diagnosi di scompenso cardiaco."
@@ -557,21 +403,18 @@ Usage: #example
 * activity[+].detail.status = #in-progress
 * activity[=].detail.code = $sct#879780004 "Telehealth monitoring for chronic heart failure (regime/therapy)"
 * activity[=].detail.code.text = "Peso quotidiano"
-* activity[=].detail.instantiatesCanonical = "http://example.org/fhir/ActivityDefinition/ad-peso-quotidiano"
 * activity[=].detail.performer[0] = Reference(DevBilancia)
 * activity[=].detail.description = "Misurazione mattutina a digiuno, 1/die."
 
 * activity[+].detail.status = #in-progress
 * activity[=].detail.code = $sct#879780004 "Telehealth monitoring for chronic heart failure (regime/therapy)"
 * activity[=].detail.code.text = "PA e FC quotidiane"
-* activity[=].detail.instantiatesCanonical = "http://example.org/fhir/ActivityDefinition/ad-pafc-quotidiane"
 * activity[=].detail.performer[0] = Reference(DevSfigmo)
 * activity[=].detail.description = "1 misurazione/die, posizione seduta, bracciale adeguato."
 
 * activity[+].detail.status = #in-progress
 * activity[=].detail.code = $sct#879780004 "Telehealth monitoring for chronic heart failure (regime/therapy)"
 * activity[=].detail.code.text = "SpO₂ quotidiana"
-* activity[=].detail.instantiatesCanonical = "http://example.org/fhir/ActivityDefinition/ad-spo2-quotidiana"
 * activity[=].detail.performer[0] = Reference(DevPulsossimetro)
 * activity[=].detail.description = "A riposo, dito indice, 1 misurazione/die."
 
@@ -623,30 +466,6 @@ Description: "Esempio di Bundle nel contesto del Piano di Telemonitoraggio."
 
 * entry[7].fullUrl = "http://example.org/fhir/Device/device-spo2"
 * entry[7].resource = DevPulsossimetro
-
-// * entry[8].fullUrl = "http://example.org/fhir/ActivityDefinition/ad-peso-quotidiano"
-// * entry[8].resource = AD-PesoQuotidiano
-
-// * entry[9].fullUrl = "http://example.org/fhir/ActivityDefinition/ad-pafc-quotidiane"
-// * entry[9].resource = AD-PAFC-Quotidiane
-
-// * entry[10].fullUrl = "http://example.org/fhir/ActivityDefinition/ad-spo2-quotidiana"
-// * entry[10].resource = AD-SpO2-Quotidiana
-
-// * entry[11].fullUrl = "http://example.org/fhir/ObservationDefinition/obsdef-peso"
-// * entry[11].resource = ObsDef-Peso
-
-// * entry[12].fullUrl = "http://example.org/fhir/ObservationDefinition/obsdef-pas"
-// * entry[12].resource = ObsDef-PAS
-
-// * entry[13].fullUrl = "http://example.org/fhir/ObservationDefinition/obsdef-pad"
-// * entry[13].resource = ObsDef-PAD
-
-// * entry[14].fullUrl = "http://example.org/fhir/ObservationDefinition/obsdef-fc"
-// * entry[14].resource = ObsDef-FC
-
-// * entry[15].fullUrl = "http://example.org/fhir/ObservationDefinition/obsdef-spo2"
-// * entry[15].resource = ObsDef-SpO2
 
 * entry[8].fullUrl = "http://example.org/fhir/Observation/obs-diagnosi-tm"
 * entry[8].resource = ObsDiagnosiTM

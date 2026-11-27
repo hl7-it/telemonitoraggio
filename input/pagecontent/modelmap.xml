@@ -41,16 +41,6 @@
                         <td><a href="map-careplan-piano-tm.html">CarePlan Mapping</a></td>
                     </tr>
                     <tr>
-                        <td><code>ActivityDefinitionPianoTM</code></td>
-                        <td>Definizione di una singola attività pianificata (tempi, frequenza, parametri da rilevare) nel contesto del telemonitoraggio.</td>
-                        <td><a href="map-activitydefinition-piano-tm.html">ActivityDefinition Mapping</a></td>
-                    </tr>
-                    <tr>
-                        <td><code>ObservationDefinitionPianoTM</code></td>
-                        <td>Definizione dei parametri clinici da rilevare durante il telemonitoraggio, comprese soglie e regole di allarme.</td>
-                        <td><a href="map-observationdefinition-piano-tm.html">ObservationDefinition Mapping</a></td>
-                    </tr>
-                    <tr>
                         <td><code>ObservationPianoTelemonitoraggio</code></td>
                         <td>Diagnosi o osservazione clinica associata al Piano di Telemonitoraggio.</td>
                         <td>Observation Mapping</td>

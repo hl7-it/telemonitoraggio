@@ -66,10 +66,6 @@ pages:
       title: Mapping Piano (Bundle/Composition)
     map-careplan-piano-tm.xml:
       title: Mapping Piano (CarePlan)
-    map-activitydefinition-piano-tm.xml:
-      title: Mapping Piano (ActivityDefinition)
-    map-observationdefinition-piano-tm.xml:
-      title: Mapping Piano (ObservationDefinition)
     map-careplan-report-tm.xml:
       title: Mapping Report Rilevazione (CarePlan)
     map-bundle-composition-tesserino-tm.xml:
@@ -196,8 +192,6 @@ groups:
     - StructureDefinition/BundlePianoTM
     - StructureDefinition/CompositionPianoTM
     - StructureDefinition/CarePlanPianoDiCuraTelemonitoraggio
-    - StructureDefinition/ActivityDefinitionPianoTM
-    - StructureDefinition/ObservationDefinitionPianoTM
     - StructureDefinition/ObservationPianoTelemonitoraggio
   GroupB:
     name: Profili Relazione Finale Telemonitoraggio
@@ -256,7 +250,6 @@ groups:
     - StructureDefinition/address-official
     - StructureDefinition/careplan-stato-type
     - StructureDefinition/dati-fabbricante-device
-    - StructureDefinition/number-of-activities-per-cycle
     - StructureDefinition/planned-end-date
     - StructureDefinition/planned-start-date
     - StructureDefinition/recordCertification
@@ -314,9 +307,6 @@ groups:
     description: >-
       Caso d’uso di follow-up di scompenso cardiaco in telemonitoraggio domiciliare: il paziente Maria Rossi viene arruolato in un percorso di telemonitoraggio e viene assegnato a un medico referente di cardiologia. Il servizio prevede l’uso di una bilancia connessa, uno sfigmomanometro e un pulsossimetro per la rilevazione giornaliera di peso, pressione arteriosa, frequenza cardiaca e saturazione di ossigeno. I dati vengono trasmessi alla piattaforma di telemedicina e raccolti in un report di rilevazione, che consente al team clinico di monitorare l’andamento del paziente e di redigere, al termine del percorso, una relazione finale di telemonitoraggio.
     resources:
-    - ActivityDefinition/ad-pafc-quotidiane
-    - ActivityDefinition/ad-peso-quotidiano
-    - ActivityDefinition/ad-spo2-quotidiana
     - AllergyIntolerance/allergia
     - Bundle/BundlePianoDiTelemonitoraggio
     - Bundle/BundleRelazioneFinale
@@ -354,20 +344,10 @@ groups:
     - Observation/obs-peso-2025-11-11
     - Observation/obs-SpO2-2025-11-11
     - Observation/obs-spo2-2025-11-09
-    - ObservationDefinition/obsdef-fc
-    - ObservationDefinition/obsdef-pad
-    - ObservationDefinition/obsdef-pas
-    - ObservationDefinition/obsdef-peso
-    - ObservationDefinition/obsdef-spo2
     - Observation/prec-esame
     - Observation/quesito-diagnostico
     - Observation/referto
     - Observation/suggerimenti-prescrittore
-    - ObservationDefinition/obsdef-fc
-    - ObservationDefinition/obsdef-pad
-    - ObservationDefinition/obsdef-pas
-    - ObservationDefinition/obsdef-peso
-    - ObservationDefinition/obsdef-spo2
     - Organization/asl-roma-1
     - Organization/osp-pertini
     - Organization/uo-cardiologia-pertini
