@@ -69,26 +69,21 @@
                         <td>Bundle documento e Composition che strutturano la Relazione Finale di Telemonitoraggio: quadro clinico, referto, diagnosi, suggerimenti, terapia e conclusioni.</td>
                         <td><a href="map-bundle-composition-relazione-tm.html">Bundle/Composition Mapping</a></td>
                     </tr>
-                    <tr>
-                        <td><code>CarePlanRelazioneFinaleTM</code></td>
-                        <td>Percorso assistenziale, con riferimento al piano originario, associato alla Relazione Finale di Telemonitoraggio.</td>
-                        <td><a href="map-careplan-relazione-tm.html">CarePlan Mapping</a></td>
-                    </tr>
-                    <tr>
+                    <!-- <tr>
                         <td><code>EncounterRelazioneFinaleTm</code></td>
                         <td>Evento di telemonitoraggio/teleriabilitazione erogato al paziente.</td>
                         <td><a href="map-encounter-relazione-tm.html">Encounter Mapping</a></td>
-                    </tr>
-                    <tr>
+                    </tr> -->
+                    <!-- <tr>
                         <td><code>ObservationRelazioneFinaleTm</code></td>
                         <td>Dati e risultati clinici inclusi nella Relazione Finale di Telemonitoraggio.</td>
                         <td><a href="map-observation-relazione-tm.html">Observation Mapping</a></td>
-                    </tr>
-                    <tr>
+                    </tr> -->
+                    <!-- <tr>
                         <td><code>SpecimenRelazioneFinaleTm</code></td>
                         <td>Campione biologico o materiale clinico associato alla Relazione Finale di Telemonitoraggio.</td>
                         <td>Specimen Mapping</td>
-                    </tr>
+                    </tr> -->
                 </tbody>
             </table>
         </div>
@@ -166,7 +161,7 @@
                     <tr>
                         <td><code>PatientTelemonitoraggio</code></td>
                         <td>Assistito coinvolto nei percorsi di telemedicina e telemonitoraggio.</td>
-                        <td>Patient Mapping</td>
+                        <td><a href="map-patient.html">Patient Mapping</td>
                     </tr>
                     <tr>
                         <td><code>PractitionerTelemonitoraggio</code> / <code>PractitionerRoleTelemonitoraggio</code></td>
@@ -194,7 +189,7 @@
                         <td>Appointment Mapping</td>
                     </tr>
                     <tr>
-                        <td><code>ObservationTelemonitoraggio</code> / <code>ObservationTelemonitoraggioNarrative</code></td>
+                        <td><code>ObservationTelemonitoraggio</code></td>
                         <td>Parametro vitale o osservazione clinica rilevata durante il telemonitoraggio, inclusi i dati testuali/narrativi.</td>
                         <td>Observation Mapping</td>
                     </tr>

@@ -37,7 +37,7 @@
           <tr><td>Struttura medico firmatario</td><td>Codice e descrizione struttura di appartenenza del medico firmatario</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td>Organization.identifier+name</td></tr>
           <tr><td>Codice e descrizione struttura del medico firmatario del piano</td><td>Codice e descrizione struttura del medico firmatario del piano</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio</td><td>Composition.attester[legalAuthenticator].party.resolve().organization.identifier + name</td></tr>
           <tr><td>Tipologia struttura del medico firmatario del piano</td><td>Tipologia struttura medico firmatario (ASL/AO etc)</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td>Organization.type</td></tr>
-          <tr><td>Presidio</td><td>Presidio di appartenenza del medico firmatario</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td style="background-color:yellow;">Composition.attester[legalAuthenticator].party.resolve().ofType(PractitionerRole).organization.resolve().ofType(Organization)</td></tr>
+          <tr><td>Presidio</td><td>Presidio di appartenenza del medico firmatario</td><td>CompositionPianoTM/PractitionerRoleTelemonitoraggio/OrganizationT2</td><td>Composition.attester[legalAuthenticator].party.resolve().ofType(PractitionerRole).organization.resolve().ofType(Organization)</td></tr>
         </tbody>
       </table>
     </div>

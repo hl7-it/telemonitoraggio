@@ -30,15 +30,22 @@
         </thead>
         <tbody>
           <tr><td>Codice identificativo del piano</td><td>Codice identificativo del piano</td><td>CarePlanPianoDiCuraTM</td><td>CarePlan.identifier</td></tr>
-          <tr><td>Medico prescrittore</td><td>Nome e Cognome del Medico che prescrive il piano</td><td>CarePlanPianoDiCuraTelemonitoraggio / PractitionerRoleTelemonitoraggio</td><td>Practitioner.name.family+given</td></tr>
-          <tr><td>Codice e descrizione Struttura medico prescrittore</td><td>Codice e descrizione Struttura medico prescrittore</td><td>CarePlanPianoDiCuraTelemonitoraggio / PractitionerRoleTelemonitoraggio/ OrganizationT2</td><td>Organization.identifier+name</td></tr>
-          <tr><td>Tipo struttura medico prescrittore</td><td>Tipologia struttura medico (ASL/AO etc)</td><td>CarePlanPianoDiCuraTelemonitoraggio / PractitionerRoleTelemonitoraggio/ OrganizationT2</td><td>Organization.type</td></tr>
-          <tr><td>Codice fiscale medico prescrittore</td><td>Codice fiscale del medico che crea il piano delle attività</td><td>CarePlanPianoDiCuraTelemonitoraggio / PractitionerRoleTelemonitoraggio</td><td>PractitionerRole.identifier</td></tr>
-          <tr><td>Tipologia di piano</td><td>Tipologia di piano (i.e. telemonitoraggio, teleriabilitazione, teleassistenza, etc.)</td><td>CarePlanPianoDiCuraTelemonitoraggio</td><td>CarePlan.category</td></tr>
-          <tr><td>Tipologia di attività</td><td>Tipologia dell'attività da eseguire (i.e. teleassistenza, teleriabilitazione neurologica, telemonitoraggio cardiologico etc.)</td><td>CarePlanPianoDiCuraTelemonitoraggio</td><td>CarePlan.activity.detail.code</td></tr>
-          <tr><td>Durata prevista del piano delle attività</td><td>Durata prevista del piano delle attività (massimo 1 anno)</td><td>CarePlanPianoDiCuraTelemonitoraggio</td><td>CarePlan.period</td></tr>
-          <tr><td>Prima programmazione</td><td>Informazione per indicare che si tratta della prima stesura del piano delle attività</td><td>CarePlanPianoDiCuraTelemonitoraggio</td><td>CarePlan.note</td></tr>
-          <tr><td>Riprogrammazione</td><td>Informazione per indicare che si tratta di un rinnovo o di una modifica del piano delle attività</td><td>CarePlanPianoDiCuraTelemonitoraggio</td><td>CarePlan.note</td></tr>
+          <tr><td>Medico prescrittore</td><td>Nome e Cognome del Medico che prescrive il piano</td><td>CarePlan / PractitionerRoleTelemonitoraggio</td><td>Practitioner.name.family+given</td></tr>
+          <tr><td>Codice e descrizione Struttura medico prescrittore</td><td>Codice e descrizione Struttura medico prescrittore</td><td>CarePlan / PractitionerRoleTelemonitoraggio/ OrganizationT2</td><td>Organization.identifier+name</td></tr>
+          <tr><td>Tipo struttura medico prescrittore</td><td>Tipologia struttura medico (ASL/AO etc)</td><td>CarePlan / PractitionerRoleTelemonitoraggio/ OrganizationT2</td><td>Organization.type</td></tr>
+          <tr><td>Codice fiscale medico prescrittore</td><td>Codice fiscale del medico che crea il piano delle attività</td><td>CarePlan / PractitionerRoleTelemonitoraggio</td><td>PractitionerRole.identifier</td></tr>
+          <tr><td>Tipologia di piano</td><td>Tipologia di piano (i.e. telemonitoraggio, teleriabilitazione, teleassistenza, etc.)</td><td>CarePlan</td><td>CarePlan.category</td></tr>
+          <tr><td>Tipologia di attività</td><td>Tipologia dell'attività da eseguire (i.e. teleassistenza, teleriabilitazione neurologica, telemonitoraggio cardiologico etc.)</td><td>CarePlan</td><td>CarePlan.activity.detail.code</td></tr>
+          <tr><td>Durata prevista del piano delle attività</td><td>Durata prevista del piano delle attività (massimo 1 anno)</td><td>CarePlan</td><td>CarePlan.period</td></tr>
+          <tr><td>Prima programmazione</td><td>Informazione per indicare che si tratta della prima stesura del piano delle attività</td><td>CarePlan</td><td>CarePlan.note</td></tr>
+          <tr><td>Riprogrammazione</td><td>Informazione per indicare che si tratta di un rinnovo o di una modifica del piano delle attività</td><td>CarePlan</td><td>CarePlan.note</td></tr>
+
+          <tr><td>Codice e descrizioneattività</td><td>Codice dell'attività</td><td>CarePlan</td><td>CarePlan.activity.detail.code</td></tr>
+          <tr><td>Tipologia di attività</td><td>Tipologia di attività</td><td>CarePlan</td><td>CarePlan.activity.detail.extension[tipologiaAttivita]</td></tr>
+          <tr><td>Numero di cicli</td><td>Numero di cicli</td><td>CarePlan</td><td>CarePlan.activity.detail.extension[numeroCicli]</td></tr>
+          <tr><td>Durata del Ciclo </td><td>Durata del ciclo</td><td>CarePlan</td><td>CarePlan.activity.detail.extension[durataCiclo]</td></tr>
+          <tr><td>Numero di attività per Ciclo</td><td>Numero di attività per ciclo</td><td>CarePlan</td><td>CarePlan.activity.detail.extension[numeroAttivitaPerCiclo]</td></tr>
+          <tr><td>Frequenza</td><td>Frequenza delle attività</td><td>CarePlan</td><td>CarePlan.activity.detail.scheduledTiming.repeat</td></tr>
         </tbody>
       </table>
     </div>

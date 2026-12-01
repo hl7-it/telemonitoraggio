@@ -107,15 +107,15 @@ pages:
 
 menu:
   Home: index.html
-  Modello Funzionale:
+  Requisiti funzionali:
     Scenario: scenario.html
-    ModelMaps: telemonitoraggio.html 
-  Implementation:
-    Mapping to Profiles: modelmap.html     
-  Support:
-    FHIR Spec: new-tab http://hl7.org/fhir/R4/index.html
-    Downloads: downloads.html  
-  Artifacts: artifacts.html
+    Modello Funzionale: telemonitoraggio.html 
+  Implementazione:
+    Mapping Profili: modelmap.html     
+  Supporto:
+    Specifica FHIR: new-tab http://hl7.org/fhir/R4/index.html
+    Download: downloads.html  
+  Artefatti: artifacts.html
 
 # ╭───────────────────────────Less Common Implementation Guide Properties──────────────────────────╮
 # │  Uncomment the properties below to configure additional properties on the ImplementationGuide  │
@@ -230,7 +230,6 @@ groups:
     - StructureDefinition/MedicationRequestTelemedicina
     - StructureDefinition/MedicationStatementTelemedicina
     - StructureDefinition/ObservationTelemonitoraggio
-    - StructureDefinition/ObservationTelemonitoraggioNarrative
     - StructureDefinition/OrganizationFabbricante
     - StructureDefinition/OrganizationT1
     - StructureDefinition/OrganizationT2
