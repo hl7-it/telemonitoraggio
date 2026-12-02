@@ -72,6 +72,8 @@ pages:
       title: Mapping Tesserino Dispositivi (Bundle/Composition)
     map-deviceusestatement-tesserino-tm.xml:
       title: Mapping Tesserino Dispositivi (DeviceUseStatement)
+    map-device-tm.xml:
+      title: Mapping Dispositivi (Device)
     map-bundle-composition-relazione-tm.xml:
       title: Mapping Relazione Finale (Bundle/Composition)
     map-careplan-relazione-tm.xml:
@@ -80,6 +82,20 @@ pages:
       title: Mapping Relazione Finale (Encounter)
     map-observation-relazione-tm.xml:
       title: Mapping Relazione Finale (Observation)
+    map-allergy-tm.xml:
+      title: Mapping Risorse Correlate (AllergyIntolerance)
+    map-medicationrequest-tm.xml:
+      title: Mapping Risorse Correlate (MedicationRequest)
+    map-procedure-tm.xml:
+      title: Mapping Risorse Correlate (Procedure)
+    map-appointment.xml:
+      title: Mapping Risorse Correlate (Appointment)
+    map-organization.xml:
+      title: Mapping Risorse Correlate (Organization)
+    map-practitioner.xml:
+      title: Mapping Risorse Correlate (Practitioner)
+    map-patient.xml:
+      title: Mapping Risorse Correlate (Patient)
   downloads.md:
     title: Downloads
 #

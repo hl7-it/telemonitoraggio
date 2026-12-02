@@ -40,11 +40,11 @@
                         <td>Piano di cura che descrive obiettivi, durata, diagnosi e attività di telemonitoraggio previste per il paziente.</td>
                         <td><a href="map-careplan-piano-tm.html">CarePlan Mapping</a></td>
                     </tr>
-                    <tr>
+                    <!-- <tr>
                         <td><code>ObservationPianoTelemonitoraggio</code></td>
                         <td>Diagnosi o osservazione clinica associata al Piano di Telemonitoraggio.</td>
-                        <td>Observation Mapping</td>
-                    </tr>
+                        <td><a href="map-observation-relazione-tm.html">Observation Mapping</a></td>
+                    </tr> -->
                 </tbody>
             </table>
         </div>
@@ -74,11 +74,11 @@
                         <td>Evento di telemonitoraggio/teleriabilitazione erogato al paziente.</td>
                         <td><a href="map-encounter-relazione-tm.html">Encounter Mapping</a></td>
                     </tr> -->
-                    <!-- <tr>
+                    <tr>
                         <td><code>ObservationRelazioneFinaleTm</code></td>
                         <td>Dati e risultati clinici inclusi nella Relazione Finale di Telemonitoraggio.</td>
                         <td><a href="map-observation-relazione-tm.html">Observation Mapping</a></td>
-                    </tr> -->
+                    </tr> 
                     <!-- <tr>
                         <td><code>SpecimenRelazioneFinaleTm</code></td>
                         <td>Campione biologico o materiale clinico associato alla Relazione Finale di Telemonitoraggio.</td>
@@ -106,12 +106,12 @@
                             / <code>CompositionReportRilevazioneTM</code>
                         </td>
                         <td>Bundle documento e Composition che strutturano il Report Rilevazione, aggregando i dati raccolti durante il telemonitoraggio.</td>
-                        <td>Bundle/Composition Mapping</td>
+                        <td><a href="map-bundle-composition-relazione-tm.html">Bundle/Composition Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>CarePlanReportRilevazioneTM</code></td>
                         <td>Percorso di gestione associato al Report Rilevazione di Telemonitoraggio.</td>
-                        <td><a href="map-careplan-report-tm.html">CarePlan Mapping</a></td>
+                        <td><a href="map-careplan-relazione-tm.html">CarePlan Mapping</a></td>
                     </tr>
                 </tbody>
             </table>
@@ -161,93 +161,93 @@
                     <tr>
                         <td><code>PatientTelemonitoraggio</code></td>
                         <td>Assistito coinvolto nei percorsi di telemedicina e telemonitoraggio.</td>
-                        <td><a href="map-patient.html">Patient Mapping</td>
+                        <td><a href="map-patient.html">Patient Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>PractitionerTelemonitoraggio</code> / <code>PractitionerRoleTelemonitoraggio</code></td>
                         <td>Professionista sanitario coinvolto nel percorso e relativo ruolo/organizzazione di appartenenza.</td>
-                        <td>Practitioner Mapping</td>
+                        <td><a href="map-practitioner.html">Practitioner Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>OrganizationT1</code> / <code>OrganizationT2</code> / <code>OrganizationT3</code></td>
                         <td>Organizzazione territoriale/aziendale (T1, es. ASL), struttura intermedia (T2, es. presidio), unità operativa (T3, es. reparto/ambulatorio).</td>
-                        <td>Organization Mapping</td>
+                        <td><a href="map-organization.html">Organization Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>OrganizationFabbricante</code></td>
                         <td>Produttore o fornitore del dispositivo impiegato nel telemonitoraggio.</td>
-                        <td>Organization Mapping</td>
+                        <td><a href="map-organization.html">Organization Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>EncounterTelemonitoraggio</code></td>
                         <td>Evento clinico o assistenziale legato alla telemedicina.</td>
-                        <td>Encounter Mapping</td>
+                        <td><a href="map-encounter-relazione-tm.html">Encounter Mapping</a></td>
                     </tr>
                     <tr>
-                        <td><code>AppointmentTelemedicina</code></td>
+                        <td><code>AppointmentTelemonitoraggio</code></td>
                         <td>Appuntamento programmato per una prestazione di telemedicina.</td>
-                        <td>Appointment Mapping</td>
+                        <td><a href="map-appointment.html">Appointment Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>ObservationTelemonitoraggio</code></td>
                         <td>Parametro vitale o osservazione clinica rilevata durante il telemonitoraggio, inclusi i dati testuali/narrativi.</td>
-                        <td>Observation Mapping</td>
+                        <td><a href="map-observation-relazione-tm.html">Observation Mapping</a></td>
                     </tr>
-                    <tr>
+                    <!-- <tr>
                         <td><code>ConditionTelemonitoraggio</code></td>
                         <td>Condizione clinica o problema di salute associato al percorso di telemonitoraggio.</td>
-                        <td>Condition Mapping</td>
-                    </tr>
+                        <td><a href="map-condition.html">Condition Mapping</a></td>
+                    </tr> -->
                     <tr>
                         <td><code>ProcedureTelemonitoraggio</code></td>
                         <td>Prestazione clinica o assistenziale eseguita nel contesto della telemedicina.</td>
-                        <td>Procedure Mapping</td>
+                        <td><a href="map-procedure-tm.html">Procedure Mapping</a></td>
                     </tr>
-                    <tr>
+                    <!-- <tr>
                         <td><code>DiagnosticReportTelemonitoraggio</code></td>
                         <td>Referto clinico associato a una prestazione di telemedicina.</td>
-                        <td>DiagnosticReport Mapping</td>
-                    </tr>
+                        <td><a href="map-diagnosticreport.html">DiagnosticReport Mapping</a></td>
+                    </tr> -->
                     <tr>
-                        <td><code>MedicationRequestTelemedicina</code> / <code>MedicationStatementTelemedicina</code></td>
-                        <td>Prescrizione farmacologica e terapia in atto/documentata nel percorso di telemedicina.</td>
-                        <td>MedicationRequest Mapping</td>
+                        <td><code>MedicationRequestTelemonitoraggio</code> / <code>MedicationStatementTelemonitoraggio</code></td>
+                        <td>Prescrizione farmacologica e terapia in atto/documentata nel percorso di telemonitoraggio.</td>
+                        <td><a href="map-medicationrequest-tm.html">MedicationRequest Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>AllergyIntoleranceTelemedicina</code></td>
                         <td>Allergie e intolleranze rilevanti del paziente in telemedicina.</td>
-                        <td>AllergyIntolerance Mapping</td>
+                        <td><a href="map-allergy-tm.html">AllergyIntolerance Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>DeviceTelemonitoraggio</code> / <code>DeviceDefinitionTelemonitoraggio</code></td>
                         <td>Dispositivo medico per la rilevazione dei parametri in telemonitoraggio e relativo modello/caratteristiche tecniche.</td>
-                        <td>Device Mapping</td>
+                        <td><a href="map-device-tm.html">Device Mapping</a></td>
                     </tr>
                     <tr>
                         <td><code>ServiceRequestTelemonitoraggio</code></td>
                         <td>Richiesta/prescrizione di una prestazione sanitaria nel contesto della telemedicina.</td>
-                        <td>ServiceRequest Mapping</td>
+                        <td><a href="map-servicerequest-tm.html">ServiceRequest Mapping</a></td>
                     </tr>
-                    <tr>
+                    <!-- <tr>
                         <td><code>CompositionTelemedicina</code></td>
                         <td>Profilo base della Composition utilizzato per i documenti clinici prodotti nell'ambito della telemedicina.</td>
-                        <td>Composition Mapping</td>
-                    </tr>
+                        <td><a href="map-composition-piano-tm.html">Composition Mapping</a></td>
+                    </tr> -->
                     <tr>
                         <td><code>CarePlanPianoDiCuraTM</code></td>
                         <td>Piano di cura di supporto utilizzato trasversalmente nei vari contesti documentali del telemonitoraggio.</td>
-                        <td>CarePlan Mapping</td>
+                        <td><a href="map-careplan-piano-tm.html">CarePlan Mapping</a></td>
                     </tr>
-                    <tr>
+                    <!-- <tr>
                         <td><code>AddressItTelemedicina</code></td>
                         <td>Indirizzo con parti addizionali specifiche per gli indirizzi italiani, utilizzato dalle risorse anagrafiche.</td>
-                        <td>Address Mapping</td>
-                    </tr>
-                    <tr>
+                        <td><a href="map-patient.html">Address Mapping</a></td>
+                    </tr> -->
+                    <!-- <tr>
                         <td><code>TimingTelemedicina</code></td>
                         <td>Rappresentazione della periodicità e delle fasce orarie delle attività programmate di telemonitoraggio.</td>
-                        <td>Timing Mapping</td>
-                    </tr>
+                        <td><a href="map-timing.html">Timing Mapping</a></td>
+                    </tr>  -->
                 </tbody>
             </table>
         </div>
